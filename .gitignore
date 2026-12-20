@@ -1,0 +1,13 @@
+Data_WP4_2/ATHENS/
+Data_WP4_2/BASEL/
+Data_WP4_2/BRNO/
+Data_WP4_2/LJUBLJANA/
+Data_WP4_2/MADRID/
+Data_WP4_2/MILAN/
+Data_WP4_2/THESSALONIKI/
+__pycache__/
+.DS_Store
+._*
+Data_WP4_2/out_wp4/hr_pm25_minute.csv
+ICLJU/ljubljana_hr_pm25.csv
+ICLJU/ICLJU_dataset_v2_PPM.csv

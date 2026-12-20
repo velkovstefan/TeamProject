@@ -1,0 +1,901 @@
+pid,city,season,garmin_rows,hr_coverage,ppm_minutes,overlap_minutes,rows_kept,ppm_date_format,note
+ATH_S_P002,Athens,summer,11520,0.354,7556,7170,2440,excel-date (day/year swapped),
+ATH_S_P003,Athens,summer,11520,0.68,2760,2156,1300,excel-date (day/year swapped),
+ATH_S_P004,Athens,summer,11520,0.707,7300,6987,4789,excel-date (day/year swapped),
+ATH_S_P005,Athens,summer,11520,0.867,1996,1523,1436,excel-date (day/year swapped),
+ATH_S_P006,Athens,summer,11520,0.861,7184,5713,4633,excel-date (day/year swapped),
+ATH_S_P007,Athens,summer,11520,0.741,4877,4877,4055,excel-date,
+ATH_S_P008,Athens,summer,11520,0.467,6163,5699,2672,excel-date (day/year swapped),
+ATH_S_P009,Athens,summer,11520,0.467,5027,5027,2917,excel-date (day/year swapped),
+ATH_S_P010,Athens,summer,11520,0.829,8190,7770,6804,excel-date (day/year swapped),
+ATH_S_P011,Athens,summer,11520,0.418,9304,8867,4350,excel-date (day/year swapped),
+ATH_S_P012,Athens,summer,11520,0.585,1492,1492,906,excel-date,
+ATH_S_P013,Athens,summer,11520,0.0,8757,4054,0,excel-date (day/year swapped),no minutes with both heart rate and PM2.5
+ATH_S_P014,Athens,summer,11520,0.594,5674,3504,1484,excel-date (day/year swapped),
+ATH_S_P015,Athens,summer,11520,0.768,72352,7576,6577,excel-date (day/year swapped),
+ATH_S_P016,Athens,summer,11520,0.795,8300,8300,6747,excel-date (day/year swapped),
+ATH_S_P017,Athens,summer,11520,0.187,4002,4002,968,excel-date,
+ATH_S_P018,Athens,summer,11520,0.196,7564,6075,1774,excel-date,
+ATH_S_P019,Athens,summer,11520,0.205,3141,3138,1415,excel-date,
+ATH_S_P020,Athens,summer,11520,0.481,4145,4145,2305,%y/%m/%d,
+ATH_S_P021,Athens,summer,11520,0.663,1236,1236,522,%y/%m/%d,
+ATH_S_P022,Athens,summer,11520,0.62,3482,3482,1975,%y/%m/%d,
+ATH_S_P023,Athens,summer,11520,0.0,2952,2952,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+ATH_S_P024,Athens,summer,11520,0.509,10185,8171,4206,excel-date (day/year swapped),
+ATH_S_P025,Athens,summer,11520,0.859,8974,7259,6163,excel-date (day/year swapped),
+ATH_S_P026,Athens,summer,11520,0.818,2583,2151,966,excel-date (day/year swapped),
+ATH_S_P027,Athens,summer,11520,0.792,5220,5220,4240,excel-date (day/year swapped),
+ATH_S_P028,Athens,summer,11520,0.642,6732,6710,4245,excel-date (day/year swapped),
+ATH_S_P029,Athens,summer,11520,0.846,6787,6476,5320,excel-date (day/year swapped),
+ATH_S_P030,Athens,summer,11520,0.859,4664,4315,3122,excel-date (day/year swapped),
+ATH_S_P031,Athens,summer,11520,0.861,6893,6471,5342,excel-date (day/year swapped),
+ATH_S_P032,Athens,summer,11520,0.883,3440,3429,1131,%y/%m/%d,
+ATH_S_P033,Athens,summer,11520,0.843,8606,8531,7013,%y/%m/%d,
+ATH_S_P034,Athens,summer,11520,0.856,4336,4336,4257,%y/%m/%d,
+ATH_S_P035,Athens,summer,11520,0.0,8537,8537,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+ATH_S_P036,Athens,summer,11520,0.871,5583,5583,5464,%y/%m/%d,
+ATH_S_P037,Athens,summer,0,,0,0,0,,missing PPM file
+ATH_S_P038,Athens,summer,11520,0.798,5641,3872,2692,excel-date (day/year swapped),
+ATH_S_P039,Athens,summer,11520,0.667,4818,4433,3039,excel-date (day/year swapped),
+ATH_S_P040,Athens,summer,11520,0.73,3256,3256,2446,excel-date (day/year swapped),
+ATH_S_P041,Athens,summer,11520,0.667,6881,6590,4583,excel-date (day/year swapped),
+ATH_S_P042,Athens,summer,11520,0.864,4705,4536,4326,excel-date (day/year swapped),
+ATH_S_P043,Athens,summer,11520,0.419,7324,1875,0,excel-date (day/year swapped),no minutes with both heart rate and PM2.5
+ATH_S_P044,Athens,summer,11520,0.823,7468,7354,6030,excel-date (day/year swapped),
+ATH_S_P049,Athens,summer,11520,0.9,20275,4985,4462,excel-date (day/year swapped),
+ATH_S_P050,Athens,summer,11520,0.0,19852,6303,0,excel-date (day/year swapped),no minutes with both heart rate and PM2.5
+ATH_S_P051,Athens,summer,11520,0.851,5000,5000,4723,excel-date,
+ATH_S_P052,Athens,summer,11520,0.779,5339,5339,4788,excel-date,
+ATH_S_P053,Athens,summer,11520,0.764,2999,2999,2842,excel-date,
+ATH_S_P054,Athens,summer,11520,0.654,11645,7724,5744,excel-date (day/year swapped),
+ATH_S_P055,Athens,summer,11520,0.784,4814,4814,4412,excel-date,
+ATH_S_P056,Athens,summer,11520,0.0,6464,0,0,excel-date,no minutes with both heart rate and PM2.5
+ATH_S_P057,Athens,summer,11520,0.802,6518,6518,5791,excel-date (day/year swapped),
+ATH_S_P058,Athens,summer,11520,0.668,6398,5639,3400,excel-date (day/year swapped),
+ATH_S_P059,Athens,summer,11520,0.809,7339,5087,4177,excel-date (day/year swapped),
+ATH_S_P060,Athens,summer,11520,0.523,8971,6152,3712,excel-date (day/year swapped),
+ATH_S_P061,Athens,summer,11520,0.68,2610,2443,2336,excel-date (day/year swapped),
+ATH_S_P062,Athens,summer,12960,0.777,8878,8878,7635,excel-date (day/year swapped),
+ATH_S_P063,Athens,summer,12960,0.762,9029,9029,8080,excel-date (day/year swapped),
+ATH_S_P064,Athens,summer,11520,0.831,9672,5963,5542,excel-date (day/year swapped),
+ATH_S_P065,Athens,summer,11520,0.347,6562,2315,1111,excel-date (day/year swapped),
+ATH_S_P066,Athens,summer,11520,0.626,8361,8361,4483,excel-date,
+ATH_S_P067,Athens,summer,11520,0.832,10165,10081,8694,excel-date,
+ATH_S_P068,Athens,summer,11520,0.845,17092,4097,3350,excel-date (day/year swapped),
+ATH_S_P069,Athens,summer,11520,0.831,1508,1348,1268,excel-date (day/year swapped),
+ATH_S_P070,Athens,summer,10080,0.98,6121,2622,2561,excel-date (day/year swapped),
+ATH_S_P071,Athens,summer,10080,0.985,21340,5163,5111,excel-date (day/year swapped),
+ATH_S_P072,Athens,summer,12960,0.744,1848,1848,1039,excel-date (day/year swapped),
+ATH_S_P073,Athens,summer,12960,0.634,5004,3036,1378,excel-date (day/year swapped),
+ATH_S_P074,Athens,summer,12960,0.72,5774,5774,4267,excel-date (day/year swapped),
+ATH_S_P075,Athens,summer,11520,0.985,12572,6406,6275,excel-date (day/year swapped),
+ATH_S_P076,Athens,summer,11520,0.863,18639,8417,6970,excel-date (day/year swapped),
+ATH_S_P077,Athens,summer,8640,0.572,15843,2763,1109,excel-date (day/year swapped),
+ATH_S_P078,Athens,summer,8640,0.305,20750,2542,294,excel-date (day/year swapped),
+ATH_S_P079,Athens,summer,8640,0.754,26820,4045,3005,excel-date (day/year swapped),
+ATH_S_P080,Athens,summer,11520,0.798,10011,6209,4858,excel-date (day/year swapped),
+ATH_S_P081,Athens,summer,11520,0.79,5425,5424,4724,excel-date (day/year swapped),
+ATH_S_P082,Athens,summer,11520,0.257,8827,5027,1615,excel-date (day/year swapped),
+ATH_S_P083,Athens,summer,11520,0.329,6063,6063,2464,excel-date (day/year swapped),
+ATH_S_P084,Athens,summer,11520,0.802,9760,5357,3452,excel-date (day/year swapped),
+ATH_S_P085,Athens,summer,11520,0.734,11475,7090,5276,excel-date (day/year swapped),
+ATH_S_P086,Athens,summer,11520,0.78,12025,8655,6449,excel-date (day/year swapped),
+ATH_S_P087,Athens,summer,11520,0.791,12260,7938,6532,excel-date (day/year swapped),
+ATH_S_P088,Athens,summer,11520,0.551,16978,4376,2486,excel-date (day/year swapped),
+ATH_S_P089,Athens,summer,11520,0.814,9065,5868,4252,excel-date (day/year swapped),
+ATH_S_P094,Athens,summer,11520,0.0,99,99,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+ATH_S_P095,Athens,summer,11520,0.779,3559,3559,1967,%y/%m/%d,
+ATH_S_P096,Athens,summer,11520,0.862,4730,4730,4519,excel-date,
+ATH_S_P097,Athens,summer,11520,0.0,3063,3063,0,excel-date,no minutes with both heart rate and PM2.5
+ATH_S_P098,Athens,summer,11520,0.787,3856,3748,3352,excel-date (day/year swapped),
+ATH_S_P099,Athens,summer,11520,0.777,4281,4281,3980,excel-date (day/year swapped),
+ATH_W_P002,Athens,winter,17280,0.619,9698,9645,6068,%y/%m/%d,
+ATH_W_P003,Athens,winter,102240,0.153,12121,12121,11210,%y/%m/%d,
+ATH_W_P004,Athens,winter,17280,0.631,10920,8763,7357,excel-date (day/year swapped),
+ATH_W_P005,Athens,winter,11520,0.845,6083,5968,5669,excel-date (day/year swapped),
+ATH_W_P006,Athens,winter,11520,0.859,7385,7179,6968,excel-date (day/year swapped),
+ATH_W_P007,Athens,winter,11520,0.856,2580,2580,2282,excel-date (day/year swapped),
+ATH_W_P008,Athens,winter,11520,0.166,7651,7543,1003,%y/%m/%d,
+ATH_W_P009,Athens,winter,11520,0.765,33947,9446,7958,excel-date (day/year swapped),
+ATH_W_P010,Athens,winter,11520,0.697,8716,6060,5159,excel-date (day/year swapped),
+ATH_W_P011,Athens,winter,11520,0.491,8408,8304,4296,%y/%m/%d,
+ATH_W_P012,Athens,winter,11520,0.799,5113,3145,2466,excel-date (day/year swapped),
+ATH_W_P013,Athens,winter,11520,0.0,9269,6258,0,excel-date (day/year swapped),no minutes with both heart rate and PM2.5
+ATH_W_P014,Athens,winter,11520,0.856,9849,6797,6412,excel-date (day/year swapped),
+ATH_W_P015,Athens,winter,11520,0.856,9010,8250,7797,excel-date (day/year swapped),
+ATH_W_P016,Athens,winter,11520,0.862,7656,6801,6396,excel-date (day/year swapped),
+ATH_W_P017,Athens,winter,11520,0.174,3961,3915,635,%y/%m/%d,
+ATH_W_P018,Athens,winter,11520,0.159,6810,5385,674,%y/%m/%d,
+ATH_W_P019,Athens,winter,11520,0.076,6556,6481,409,%y/%m/%d,
+ATH_W_P020,Athens,winter,11520,0.824,5881,4903,3181,excel-date (day/year swapped),
+ATH_W_P021,Athens,winter,0,,0,0,0,,missing Garmin file
+ATH_W_P022,Athens,winter,0,,0,0,0,,missing Garmin file
+ATH_W_P023,Athens,winter,0,,0,0,0,,missing Garmin file
+ATH_W_P024,Athens,winter,12960,0.855,43272,6594,5646,excel-date (day/year swapped),
+ATH_W_P025,Athens,winter,12960,0.858,10948,1257,576,excel-date (day/year swapped),
+ATH_W_P026,Athens,winter,12960,0.717,38643,8427,6946,excel-date (day/year swapped),
+ATH_W_P027,Athens,winter,12960,0.714,27744,6772,5540,excel-date (day/year swapped),
+ATH_W_P028,Athens,winter,12960,0.76,32339,7496,5619,excel-date (day/year swapped),
+ATH_W_P029,Athens,winter,11520,0.869,22513,4340,3213,excel-date (day/year swapped),
+ATH_W_P030,Athens,winter,11520,0.866,3622,3622,2452,excel-date,
+ATH_W_P031,Athens,winter,11520,0.865,18608,3899,2298,excel-date (day/year swapped),
+ATH_W_P032,Athens,winter,17280,0.693,23915,9484,5422,excel-date (day/year swapped),
+ATH_W_P033,Athens,winter,17280,0.835,7939,6522,5376,excel-date (day/year swapped),
+ATH_W_P034,Athens,winter,14400,0.517,5232,4496,821,excel-date (day/year swapped),
+ATH_W_P035,Athens,winter,14400,0.536,8010,6936,3239,excel-date (day/year swapped),
+ATH_W_P036,Athens,winter,14400,0.877,6164,5588,5272,excel-date (day/year swapped),
+ATH_W_P037,Athens,winter,14400,0.825,4384,4384,4229,excel-date (day/year swapped),
+ATH_W_P038,Athens,winter,14400,0.762,12201,2845,1856,excel-date (day/year swapped),
+ATH_W_P039,Athens,winter,14400,0.742,2594,2594,1713,%y/%m/%d,
+ATH_W_P040,Athens,winter,14400,0.771,5113,1459,502,excel-date (day/year swapped),
+ATH_W_P041,Athens,winter,0,,0,0,0,,missing PPM file
+ATH_W_P042,Athens,winter,12960,0.771,8981,5441,3926,excel-date (day/year swapped),
+ATH_W_P043,Athens,winter,12960,0.695,1903,1903,1374,excel-date (day/year swapped),
+ATH_W_P044,Athens,winter,0,,0,0,0,,missing Garmin file
+ATH_W_P045,Athens,winter,12960,0.823,3812,3651,3545,excel-date (day/year swapped),
+ATH_W_P046,Athens,winter,12960,0.366,6595,6365,3711,excel-date (day/year swapped),
+ATH_W_P047,Athens,winter,12960,0.708,5343,5343,3285,excel-date,
+ATH_W_P048,Athens,winter,0,,0,0,0,,missing Garmin file
+ATH_W_P049,Athens,winter,11520,0.859,5480,5386,5341,%y/%m/%d,
+ATH_W_P050,Athens,winter,0,,0,0,0,,missing Garmin file
+ATH_W_P051,Athens,winter,11520,0.329,5845,5406,1857,excel-date (day/year swapped),
+ATH_W_P052,Athens,winter,11520,0.838,566,566,566,excel-date (day/year swapped),
+ATH_W_P053,Athens,winter,11520,0.433,3672,3672,47,excel-date (day/year swapped),
+ATH_W_P054,Athens,winter,11520,0.346,6651,6651,2692,excel-date (day/year swapped),
+ATH_W_P055,Athens,winter,11520,0.708,6432,6150,5144,excel-date (day/year swapped),
+ATH_W_P056,Athens,winter,11520,0.442,3389,3389,2011,excel-date (day/year swapped),
+ATH_W_P057,Athens,winter,11520,0.827,3399,3399,3302,excel-date (day/year swapped),
+ATH_W_P058,Athens,winter,11520,0.776,6953,6953,6389,excel-date (day/year swapped),
+ATH_W_P059,Athens,winter,11520,0.828,4838,4838,4288,excel-date (day/year swapped),
+ATH_W_P060,Athens,winter,14400,0.814,7810,7192,6034,excel-date (day/year swapped),
+ATH_W_P061,Athens,winter,14400,0.831,5238,4130,3732,%y/%m/%d,
+ATH_W_P062,Athens,winter,11520,0.818,6527,6262,5418,excel-date (day/year swapped),
+ATH_W_P063,Athens,winter,11520,0.0,5900,5187,1,excel-date (day/year swapped),
+ATH_W_P064,Athens,winter,11520,0.854,14680,4021,2889,excel-date (day/year swapped),
+ATH_W_P065,Athens,winter,11520,0.428,19045,5214,2709,excel-date (day/year swapped),
+ATH_W_P066,Athens,winter,11520,0.588,2377,2377,882,%y/%m/%d,
+ATH_W_P067,Athens,winter,11520,0.81,7592,7477,6322,%y/%m/%d,
+ATH_W_P068,Athens,winter,11520,0.702,3434,2522,1373,excel-date (day/year swapped),
+ATH_W_P069,Athens,winter,11520,0.803,9101,6293,4978,excel-date (day/year swapped),
+ATH_W_P070,Athens,winter,11520,0.87,7112,5285,4315,excel-date (day/year swapped),
+ATH_W_P071,Athens,winter,11520,0.916,4931,3279,2632,excel-date (day/year swapped),
+ATH_W_P072,Athens,winter,11520,0.849,5478,5478,4214,excel-date,
+ATH_W_P073,Athens,winter,11520,0.47,2519,2519,1168,excel-date (day/year swapped),
+ATH_W_P074,Athens,winter,11520,0.791,8458,6884,5119,excel-date (day/year swapped),
+ATH_W_P075,Athens,winter,12960,0.624,3439,3439,1681,%y/%m/%d,
+ATH_W_P076,Athens,winter,12960,0.81,9311,9311,8352,%y/%m/%d,
+ATH_W_P077,Athens,winter,0,,0,0,0,,missing Garmin file
+ATH_W_P078,Athens,winter,11520,0.374,5188,5188,2206,excel-date,
+ATH_W_P079,Athens,winter,11520,0.845,10947,6157,5629,excel-date,
+ATH_W_P080,Athens,winter,11520,0.862,7651,7651,6163,excel-date (day/year swapped),
+ATH_W_P081,Athens,winter,11520,0.873,22823,6211,5091,excel-date (day/year swapped),
+ATH_W_P082,Athens,winter,11520,0.132,21226,8155,1302,excel-date (day/year swapped),
+ATH_W_P083,Athens,winter,11520,0.133,19364,8120,1294,excel-date (day/year swapped),
+ATH_W_P084,Athens,winter,15840,0.733,25180,8706,6912,excel-date (day/year swapped),
+ATH_W_P085,Athens,winter,15840,0.565,54082,5056,3923,excel-date (day/year swapped),
+ATH_W_P086,Athens,winter,11520,0.874,9465,9189,7992,excel-date (day/year swapped),
+ATH_W_P087,Athens,winter,11520,0.607,3658,3448,1911,excel-date (day/year swapped),
+ATH_W_P088,Athens,winter,11520,0.607,7649,7375,5291,excel-date (day/year swapped),
+ATH_W_P089,Athens,winter,11520,0.728,23178,5805,3759,excel-date (day/year swapped),
+ATH_W_P090,Athens,winter,11520,0.495,15435,3117,2951,excel-date (day/year swapped),
+ATH_W_P091,Athens,winter,11520,0.84,35906,830,741,excel-date (day/year swapped),
+ATH_W_P092,Athens,winter,0,,0,0,0,,missing PPM file
+ATH_W_P093,Athens,winter,11520,0.888,16494,2707,1805,excel-date (day/year swapped),
+ATH_W_P094,Athens,winter,11520,0.28,82416,1975,0,excel-date (day/year swapped),no minutes with both heart rate and PM2.5
+ATH_W_P095,Athens,winter,11520,0.72,14259,2896,1757,excel-date (day/year swapped),
+ATH_W_P096,Athens,winter,11520,0.823,4949,4838,4232,%y/%m/%d,
+ATH_W_P097,Athens,winter,11520,0.781,8356,8284,3524,%y/%m/%d,
+ATH_W_P098,Athens,winter,11520,0.761,5260,5260,4025,%y/%m/%d,
+ATH_W_P099,Athens,winter,11520,0.768,9282,9175,7162,%y/%m/%d,
+ATH_W_P100,Athens,winter,11520,0.614,9505,9505,5375,excel-date,
+ATH_W_P101,Athens,winter,11520,0.784,1801,1801,846,excel-date,
+BSL_S_P001,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P002,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P003,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P004,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P005,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P006,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P007,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P009,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P010,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P011,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P012,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P013,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P014,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P015,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P016,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P017,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P018,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P019,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P020,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P021,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P022,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P023,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P024,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P025,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P026,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P027,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P028,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P029,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P030,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P032,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P034,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P035,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P036,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P037,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P038,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P039,Basel,summer,87840,0.0,5519,5519,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_S_P041,Basel,summer,14400,0.786,7356,7356,7191,%y/%m/%d,
+BSL_S_P042,Basel,summer,0,,0,0,0,,missing Garmin file
+BSL_S_P043,Basel,summer,87840,0.0,133,133,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_S_P044,Basel,summer,87840,0.0,7776,7776,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_S_P045,Basel,summer,87840,0.0,5362,5362,0,%Y-%m-%d,no minutes with both heart rate and PM2.5
+BSL_S_P046,Basel,summer,87840,0.0,7560,7560,0,%Y-%m-%d,no minutes with both heart rate and PM2.5
+BSL_S_P047,Basel,summer,0,,0,0,0,,missing PPM file
+BSL_S_P048,Basel,summer,87840,0.0,9935,9935,0,%Y-%m-%d,no minutes with both heart rate and PM2.5
+BSL_W_P001,Basel,winter,0,,0,0,0,,missing Garmin file
+BSL_W_P002,Basel,winter,87840,0.0,7249,7249,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_W_P003,Basel,winter,11520,0.755,4130,4130,4041,%y/%m/%d,
+BSL_W_P004,Basel,winter,11520,0.731,2293,2293,2292,%y/%m/%d,
+BSL_W_P005,Basel,winter,0,,0,0,0,,missing Garmin file
+BSL_W_P006,Basel,winter,11520,0.786,8459,8459,7881,%y/%m/%d,
+BSL_W_P007,Basel,winter,11520,0.813,8807,8807,8155,%y/%m/%d,
+BSL_W_P008,Basel,winter,87840,0.0,7268,7268,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_W_P009,Basel,winter,11520,0.701,6039,6039,4346,%y/%m/%d,
+BSL_W_P011,Basel,winter,11520,0.894,9350,9350,9208,%y/%m/%d,
+BSL_W_P013,Basel,winter,87840,0.0,6536,6536,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_W_P014,Basel,winter,11520,0.698,8365,8365,6537,%y/%m/%d,
+BSL_W_P015,Basel,winter,11520,0.692,9018,9018,6590,%y/%m/%d,
+BSL_W_P016,Basel,winter,11520,0.788,8965,8965,8029,%y/%m/%d,
+BSL_W_P017,Basel,winter,87840,0.0,5520,5520,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_W_P018,Basel,winter,0,,0,0,0,,missing Garmin file
+BSL_W_P019,Basel,winter,11520,0.859,9157,9157,8968,%y/%m/%d,
+BSL_W_P020,Basel,winter,11520,0.845,6294,6294,6221,%y/%m/%d,
+BSL_W_P021,Basel,winter,87840,0.113,1576,1576,1563,%y/%m/%d,
+BSL_W_P022,Basel,winter,11520,0.828,2598,2598,2506,%y/%m/%d,
+BSL_W_P023,Basel,winter,0,,0,0,0,,missing Garmin file
+BSL_W_P024,Basel,winter,87840,0.093,8183,8183,6433,%y/%m/%d,
+BSL_W_P026,Basel,winter,87840,0.11,7885,7885,7765,%y/%m/%d,
+BSL_W_P027,Basel,winter,0,,0,0,0,,missing Garmin file
+BSL_W_P028,Basel,winter,0,,0,0,0,,missing Garmin file
+BSL_W_P029,Basel,winter,87840,0.113,9154,9154,8999,%y/%m/%d,
+BSL_W_P030,Basel,winter,87840,0.114,5022,5022,3991,%y/%m/%d,
+BSL_W_P031,Basel,winter,80640,0.116,7939,7939,7291,%y/%m/%d,
+BSL_W_P032,Basel,winter,11520,0.857,8578,8578,8366,%y/%m/%d,
+BSL_W_P033,Basel,winter,0,,0,0,0,,missing Garmin file
+BSL_W_P034,Basel,winter,11520,0.852,7495,7495,7328,%y/%m/%d,
+BSL_W_P035,Basel,winter,0,,0,0,0,,missing Garmin file
+BSL_W_P036,Basel,winter,87840,0.105,7034,7034,6427,%y/%m/%d,
+BSL_W_P037,Basel,winter,87840,0.0,7390,7390,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_W_P038,Basel,winter,11520,0.777,8936,8936,7630,%y/%m/%d,
+BSL_W_P039,Basel,winter,87840,0.104,8706,8706,7787,%y/%m/%d,
+BSL_W_P041,Basel,winter,87840,0.139,7464,7464,7210,%y/%m/%d,
+BSL_W_P042,Basel,winter,0,,0,0,0,,missing Garmin file
+BSL_W_P043,Basel,winter,87840,0.071,8473,8473,4954,%y/%m/%d,
+BSL_W_P044,Basel,winter,86400,0.115,8364,8364,8271,%y/%m/%d,
+BSL_W_P045,Basel,winter,87840,0.0,5992,5992,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_W_P046,Basel,winter,87840,0.0,8136,8136,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_W_P048,Basel,winter,87840,0.0,10088,10088,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+BSL_W_P050,Basel,winter,0,,0,0,0,,missing Garmin file
+BSL_W_P051,Basel,winter,87840,0.072,8704,8704,5269,%y/%m/%d,
+BSL_W_P052,Basel,winter,11520,0.509,7757,7757,4440,%y/%m/%d,
+BRN_S_P001,Brno,summer,11520,0.836,8066,8066,7690,excel-date,
+BRN_S_P002,Brno,summer,11520,0.276,3877,3877,25,excel-date,
+BRN_S_P003,Brno,summer,11520,0.809,8291,8291,7548,excel-date,
+BRN_S_P004,Brno,summer,11520,0.51,9766,9766,5461,excel-date,
+BRN_S_P005,Brno,summer,11520,0.393,2462,2462,742,excel-date,
+BRN_S_P006,Brno,summer,11520,0.866,8400,8400,8252,excel-date,
+BRN_S_P007,Brno,summer,11520,0.803,8688,8688,6869,excel-date,
+BRN_S_P008,Brno,summer,11520,0.853,9024,9024,8552,excel-date,
+BRN_S_P009,Brno,summer,11520,0.757,7540,7480,5900,excel-date,
+BRN_S_P010,Brno,summer,11520,0.815,9509,9509,9132,excel-date,
+BRN_S_P011,Brno,summer,11520,0.812,7479,7419,6526,excel-date,
+BRN_S_P012,Brno,summer,11520,0.757,1112,1112,1095,excel-date,
+BRN_S_P013,Brno,summer,11520,0.191,7182,7182,1251,excel-date,
+BRN_S_P014,Brno,summer,0,,0,0,0,,missing PPM file
+BRN_S_P015,Brno,summer,11520,0.827,8340,8340,7238,excel-date,
+BRN_S_P016,Brno,summer,11520,0.882,9437,9437,9012,excel-date,
+BRN_S_P017,Brno,summer,1440,0.172,5416,452,0,excel-date,no minutes with both heart rate and PM2.5
+BRN_S_P018,Brno,summer,11520,0.856,1903,1903,1903,excel-date,
+BRN_S_P019,Brno,summer,11520,0.877,9124,9124,8990,excel-date,
+BRN_S_P020,Brno,summer,11520,0.227,5833,5721,1266,excel-date,
+BRN_S_P021,Brno,summer,11520,0.819,4028,4027,3624,excel-date,
+BRN_S_P022,Brno,summer,11520,0.832,7734,7734,7290,excel-date,
+BRN_S_P023,Brno,summer,11520,0.844,4434,4434,4263,excel-date,
+BRN_S_P024,Brno,summer,11520,0.103,6574,6574,227,excel-date,
+BRN_S_P025,Brno,summer,11520,0.847,9724,9724,8616,excel-date,
+BRN_S_P026,Brno,summer,11520,0.834,9608,9608,8887,excel-date,
+BRN_S_P027,Brno,summer,11520,0.479,7327,7327,4816,excel-date,
+BRN_S_P028,Brno,summer,11520,0.709,5390,5390,4448,excel-date,
+BRN_S_P029,Brno,summer,11520,0.427,9892,9835,4702,excel-date,
+BRN_S_P030,Brno,summer,11520,0.834,8898,8898,8562,excel-date,
+BRN_S_P031,Brno,summer,11520,0.835,4280,4280,4048,excel-date,
+BRN_S_P032,Brno,summer,11520,0.828,7057,7057,6441,excel-date,
+BRN_S_P033,Brno,summer,11520,0.855,1880,1880,1868,excel-date,
+BRN_S_P034,Brno,summer,11520,0.786,5858,5858,4722,excel-date,
+BRN_S_P035,Brno,summer,11520,0.778,7739,7739,6423,excel-date,
+BRN_S_P036,Brno,summer,11520,0.851,4109,4109,4087,excel-date,
+BRN_S_P037,Brno,summer,11520,0.62,8193,8193,5402,excel-date,
+BRN_S_P038,Brno,summer,11520,0.745,9210,9210,6979,excel-date,
+BRN_S_P039,Brno,summer,11520,0.725,430,430,402,excel-date,
+BRN_S_P040,Brno,summer,11520,0.653,8076,8076,5717,excel-date,
+BRN_S_P041,Brno,summer,11520,0.841,7643,7643,7229,excel-date,
+BRN_S_P042,Brno,summer,11520,0.855,8727,8727,8488,excel-date,
+BRN_S_P043,Brno,summer,11520,0.843,7390,7390,6214,excel-date,
+BRN_S_P044,Brno,summer,11520,0.34,7390,7390,2548,excel-date,
+BRN_S_P045,Brno,summer,11520,0.0,7553,7553,0,excel-date,no minutes with both heart rate and PM2.5
+BRN_W_P001,Brno,winter,11520,0.867,8135,8135,8043,excel-date,
+BRN_W_P002,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P003,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P004,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P005,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P006,Brno,winter,11520,0.77,7287,7287,6570,excel-date,
+BRN_W_P007,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P008,Brno,winter,11520,0.716,3597,3597,2668,excel-date,
+BRN_W_P010,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P011,Brno,winter,11520,0.705,2394,2394,1508,excel-date,
+BRN_W_P012,Brno,winter,11520,0.859,8877,8877,8664,excel-date,
+BRN_W_P013,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P014,Brno,winter,11520,0.0,7735,7735,0,excel-date,no minutes with both heart rate and PM2.5
+BRN_W_P016,Brno,winter,11520,0.0,6103,6103,1,excel-date,
+BRN_W_P017,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P019,Brno,winter,11520,0.422,9850,9850,4717,excel-date,
+BRN_W_P020,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P021,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P022,Brno,winter,11520,0.815,6322,6322,6077,excel-date,
+BRN_W_P023,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P024,Brno,winter,11520,0.856,8195,8195,7955,excel-date,
+BRN_W_P026,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P027,Brno,winter,11520,0.836,6040,6040,5730,excel-date,
+BRN_W_P028,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P029,Brno,winter,11520,0.839,7890,7890,7469,excel-date,
+BRN_W_P030,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P031,Brno,winter,11520,0.844,4226,4226,4143,excel-date,
+BRN_W_P032,Brno,winter,11520,0.0,5831,5831,0,excel-date,no minutes with both heart rate and PM2.5
+BRN_W_P034,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P035,Brno,winter,11520,0.181,3023,3023,1078,excel-date,
+BRN_W_P038,Brno,winter,11520,0.878,9139,8348,8074,excel-date,
+BRN_W_P041,Brno,winter,11520,0.0,7012,6952,0,excel-date,no minutes with both heart rate and PM2.5
+BRN_W_P042,Brno,winter,11520,0.835,5484,5484,5265,excel-date,
+BRN_W_P045,Brno,winter,11520,0.815,9634,9589,8492,excel-date,
+BRN_W_P046,Brno,winter,11520,0.785,9650,9606,8317,excel-date,
+BRN_W_P051,Brno,winter,11520,0.0,9190,9190,0,excel-date,no minutes with both heart rate and PM2.5
+BRN_W_P053,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P055,Brno,winter,11520,0.847,4820,4820,4579,excel-date,
+BRN_W_P057,Brno,winter,11520,0.735,4820,4820,3585,excel-date,
+BRN_W_P059,Brno,winter,0,,0,0,0,,missing PPM file
+BRN_W_P061,Brno,winter,11520,0.863,5271,5271,5064,excel-date,
+BRN_W_P064,Brno,winter,0,,0,0,0,,missing Garmin file
+BRN_W_P066,Brno,winter,11520,0.858,5064,5064,5031,excel-date,
+BRN_W_P071,Brno,winter,11520,0.836,6720,6720,6382,excel-date,
+BRN_W_P072,Brno,winter,0,,0,0,0,,missing Garmin file
+BRN_W_P075,Brno,winter,11520,0.711,7507,7468,6780,excel-date,
+BRN_W_P076,Brno,winter,11520,0.841,5960,5960,5733,excel-date,
+BRN_W_P077,Brno,winter,11520,0.0,9244,9244,0,excel-date,no minutes with both heart rate and PM2.5
+BRN_W_P078,Brno,winter,11520,0.828,7756,7756,7405,excel-date,
+BRN_W_P081,Brno,winter,11520,0.364,6560,6560,3061,excel-date,
+BRN_W_P082,Brno,winter,11520,0.885,6642,6642,6524,excel-date,
+BRN_W_P084,Brno,winter,11520,0.55,5160,5160,4021,excel-date,
+BRN_W_P085,Brno,winter,11520,0.756,5965,5965,4907,excel-date,
+BRN_W_P086,Brno,winter,11520,0.88,9043,8985,8069,excel-date,
+BRN_W_P087,Brno,winter,11520,0.865,9977,9977,9267,excel-date,
+BRN_W_P088,Brno,winter,11520,0.851,5503,5503,5070,excel-date,
+LJU_S_P001,Ljubljana,summer,11520,0.442,1610,1610,1302,%y/%m/%d,
+LJU_S_P002,Ljubljana,summer,11520,0.366,4289,4289,2256,%y/%m/%d,
+LJU_S_P003,Ljubljana,summer,8640,0.801,3868,3868,3533,%y/%m/%d,
+LJU_S_P004,Ljubljana,summer,14400,0.683,7201,7201,6926,%y/%m/%d,
+LJU_S_P005,Ljubljana,summer,12960,0.751,6303,6303,6025,%y/%m/%d,
+LJU_S_P006,Ljubljana,summer,12960,0.65,5978,5978,5952,%y/%m/%d,
+LJU_S_P007,Ljubljana,summer,12960,0.722,5412,5412,4370,%y/%m/%d,
+LJU_S_P008,Ljubljana,summer,14400,0.32,4551,4551,2273,%y/%m/%d,
+LJU_S_P010,Ljubljana,summer,14400,0.684,1809,1809,1809,%y/%m/%d,
+LJU_S_P012,Ljubljana,summer,14400,0.673,6081,6081,5715,%y/%m/%d,
+LJU_S_P014,Ljubljana,summer,14400,0.186,3271,3271,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+LJU_S_P016,Ljubljana,summer,12960,0.647,4728,4728,3972,%y/%m/%d,
+LJU_S_P018,Ljubljana,summer,14400,0.678,8569,8569,8243,%y/%m/%d,
+LJU_S_P019,Ljubljana,summer,14400,0.693,8226,8226,6933,%y/%m/%d,
+LJU_S_P020,Ljubljana,summer,5760,0.756,9756,5560,4306,%y/%m/%d,
+LJU_S_P021,Ljubljana,summer,14400,0.692,3583,3583,3392,%y/%m/%d,
+LJU_S_P022,Ljubljana,summer,14400,0.682,6435,6435,5970,%y/%m/%d,
+LJU_S_P023,Ljubljana,summer,14400,0.649,2492,2492,2263,%y/%m/%d,
+LJU_S_P024,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P025,Ljubljana,summer,14400,0.681,3481,3481,2742,%y/%m/%d,
+LJU_S_P026,Ljubljana,summer,14400,0.653,2958,2958,2177,%y/%m/%d,
+LJU_S_P027,Ljubljana,summer,14400,0.662,8195,8195,7701,%y/%m/%d,
+LJU_S_P028,Ljubljana,summer,14400,0.65,8048,8048,7539,%y/%m/%d,
+LJU_S_P029,Ljubljana,summer,17280,0.313,9857,9857,4636,%y/%m/%d,
+LJU_S_P030,Ljubljana,summer,17280,0.68,8273,8273,7895,%y/%m/%d,
+LJU_S_P031,Ljubljana,summer,12960,0.648,1136,1136,1071,%y/%m/%d,
+LJU_S_P033,Ljubljana,summer,10080,0.716,3619,3259,2522,%y/%m/%d,
+LJU_S_P034,Ljubljana,summer,14400,0.533,8468,8468,6615,%y/%m/%d,
+LJU_S_P035,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P036,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P037,Ljubljana,summer,15840,0.51,10087,10087,6804,%y/%m/%d,
+LJU_S_P038,Ljubljana,summer,8640,0.267,147,147,128,%y/%m/%d,
+LJU_S_P040,Ljubljana,summer,14400,0.689,2156,2156,1815,%y/%m/%d,
+LJU_S_P042,Ljubljana,summer,15840,0.615,4827,4827,4719,%y/%m/%d,
+LJU_S_P044,Ljubljana,summer,15840,0.7,11040,11040,10064,%y/%m/%d,
+LJU_S_P045,Ljubljana,summer,12960,0.726,3543,3543,3481,%y/%m/%d,
+LJU_S_P046,Ljubljana,summer,12960,0.68,2112,2112,1602,%y/%m/%d,
+LJU_S_P047,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P048,Ljubljana,summer,12960,0.64,8223,8223,6951,%y/%m/%d,
+LJU_S_P051,Ljubljana,summer,11520,0.625,4291,4291,3811,%y/%m/%d,
+LJU_S_P056,Ljubljana,summer,15840,0.694,6160,6160,5595,%y/%m/%d,
+LJU_S_P057,Ljubljana,summer,15840,0.321,4258,4258,1711,%y/%m/%d,
+LJU_S_P058,Ljubljana,summer,14400,0.666,2621,2621,2041,%y/%m/%d,
+LJU_S_P059,Ljubljana,summer,12960,0.691,6931,6931,6724,%y/%m/%d,
+LJU_S_P060,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P062,Ljubljana,summer,14400,0.631,3373,3373,3300,%y/%m/%d,
+LJU_S_P063,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P064,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P065,Ljubljana,summer,15840,0.679,1777,1777,1500,%y/%m/%d,
+LJU_S_P066,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P067,Ljubljana,summer,12960,0.245,5503,5503,1395,excel-date,
+LJU_S_P068,Ljubljana,summer,12960,0.157,4959,4697,447,%y/%m/%d,
+LJU_S_P069,Ljubljana,summer,12960,0.003,2566,2566,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+LJU_S_P070,Ljubljana,summer,12960,0.461,2901,2901,2496,%y/%m/%d,
+LJU_S_P071,Ljubljana,summer,14400,0.64,4702,4702,4084,%y/%m/%d,
+LJU_S_P072,Ljubljana,summer,14400,0.627,4923,4923,4534,%y/%m/%d,
+LJU_S_P073,Ljubljana,summer,14400,0.058,5950,5950,341,%y/%m/%d,
+LJU_S_P074,Ljubljana,summer,10080,0.524,158,158,155,%y/%m/%d,
+LJU_S_P075,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P076,Ljubljana,summer,15840,0.473,8281,8281,5335,%y/%m/%d,
+LJU_S_P077,Ljubljana,summer,15840,0.403,9659,9659,4813,%y/%m/%d,
+LJU_S_P078,Ljubljana,summer,11520,0.755,7951,7950,6445,%y/%m/%d,
+LJU_S_P079,Ljubljana,summer,14400,0.46,7088,7088,4752,%y/%m/%d,
+LJU_S_P080,Ljubljana,summer,12960,0.619,6811,6811,5730,%y/%m/%d,
+LJU_S_P081,Ljubljana,summer,12960,0.667,8336,8336,7286,%y/%m/%d,
+LJU_S_P083,Ljubljana,summer,12960,0.614,7807,7807,7011,%y/%m/%d,
+LJU_S_P086,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P087,Ljubljana,summer,12960,0.66,4025,4025,3414,%y/%m/%d,
+LJU_S_P088,Ljubljana,summer,12960,0.622,7175,7175,6781,excel-date,
+LJU_S_P089,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P090,Ljubljana,summer,12960,0.666,7125,7125,6552,%y/%m/%d,
+LJU_S_P091,Ljubljana,summer,12960,0.673,7585,7585,6925,%y/%m/%d,
+LJU_S_P092,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P093,Ljubljana,summer,12960,0.742,3943,3943,3681,%y/%m/%d,
+LJU_S_P094,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P095,Ljubljana,summer,12960,0.56,3883,3883,3777,%y/%m/%d,
+LJU_S_P096,Ljubljana,summer,0,,0,0,0,,missing PPM file
+LJU_S_P097,Ljubljana,summer,12960,0.643,8002,8002,6956,excel-date,
+LJU_W_P001,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P003,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P005,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P006,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P007,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P008,Ljubljana,winter,12960,0.0,6864,6864,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+LJU_W_P009,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P010,Ljubljana,winter,12960,0.764,6383,6383,6108,%y/%m/%d,
+LJU_W_P011,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P012,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P013,Ljubljana,winter,12960,0.0,6955,6955,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+LJU_W_P014,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P015,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P016,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P018,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P019,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P020,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P021,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P022,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P023,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P024,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P025,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P026,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P027,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P028,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P029,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P030,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P031,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P032,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P033,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P034,Ljubljana,winter,11520,0.795,1909,1909,1106,%y/%m/%d,
+LJU_W_P035,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P036,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P038,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P039,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P040,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P042,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P044,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P045,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P046,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P047,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P048,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P049,Ljubljana,winter,12960,0.677,6675,3756,2189,%y/%m/%d,
+LJU_W_P051,Ljubljana,winter,11520,0.864,8166,8166,7856,%y/%m/%d,
+LJU_W_P054,Ljubljana,winter,11520,0.846,11057,11057,9627,%y/%m/%d,
+LJU_W_P056,Ljubljana,winter,14400,0.807,8141,8141,6932,%y/%m/%d,
+LJU_W_P057,Ljubljana,winter,0,,0,0,0,,missing Garmin file
+LJU_W_P058,Ljubljana,winter,11520,0.848,8011,8011,7855,%y/%m/%d,
+LJU_W_P060,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P061,Ljubljana,winter,10080,0.833,5603,5603,5271,%y/%m/%d,
+LJU_W_P062,Ljubljana,winter,12960,0.68,7709,7709,6796,%y/%m/%d,
+LJU_W_P063,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P064,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P065,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P066,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P067,Ljubljana,winter,11520,0.706,7579,7579,6023,%y/%m/%d,
+LJU_W_P068,Ljubljana,winter,11520,0.575,2443,2089,1826,%y/%m/%d,
+LJU_W_P069,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P070,Ljubljana,winter,11520,0.676,1177,1177,215,%y/%m/%d,
+LJU_W_P071,Ljubljana,winter,10080,0.844,6509,6509,5665,%y/%m/%d,
+LJU_W_P072,Ljubljana,winter,10080,0.823,5913,5913,4567,%y/%m/%d,
+LJU_W_P073,Ljubljana,winter,0,,0,0,0,,missing Garmin file
+LJU_W_P074,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P075,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P076,Ljubljana,winter,11520,0.771,5043,4853,3631,%y/%m/%d,
+LJU_W_P077,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P078,Ljubljana,winter,11520,0.86,2629,2629,2527,%y/%m/%d,
+LJU_W_P079,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P080,Ljubljana,winter,11520,0.854,8995,8935,7361,%y/%m/%d,
+LJU_W_P081,Ljubljana,winter,0,,0,0,0,,missing PPM file
+LJU_W_P082,Ljubljana,winter,0,,0,0,0,,missing Garmin file
+LJU_W_P083,Ljubljana,winter,11520,0.81,7272,7272,6723,%y/%m/%d,
+LJU_W_P084,Ljubljana,winter,10080,0.869,4833,4833,4149,%y/%m/%d,
+LJU_W_P085,Ljubljana,winter,10080,0.859,6620,6620,5892,%y/%m/%d,
+LJU_W_P086,Ljubljana,winter,0,,0,0,0,,missing PPM file
+MAD_S_P003,Madrid,summer,11520,0.759,4560,4560,3940,%y/%m/%d,
+MAD_S_P007,Madrid,summer,11520,0.854,6766,6766,6350,%y/%m/%d,
+MAD_S_P027,Madrid,summer,11520,0.65,5725,5725,4009,%y/%m/%d,
+MAD_S_P028,Madrid,summer,11520,0.803,1947,1947,1936,%y/%m/%d,
+MAD_S_P029,Madrid,summer,11520,0.778,1024,1024,938,%y/%m/%d,
+MAD_S_P031,Madrid,summer,11520,0.693,4237,4237,4203,%y/%m/%d,
+MAD_S_P040,Madrid,summer,11520,0.809,1397,1397,1257,%y/%m/%d,
+MAD_S_P044,Madrid,summer,11520,0.834,1799,1799,1656,%y/%m/%d,
+MAD_S_P054,Madrid,summer,11520,0.659,4256,4256,3678,%y/%m/%d,
+MAD_S_P056,Madrid,summer,11520,0.462,2901,2901,1817,%y/%m/%d,
+MAD_S_P058,Madrid,summer,11520,0.822,1145,1145,1137,%y/%m/%d,
+MAD_S_P064,Madrid,summer,11520,0.84,7544,7544,7185,%y/%m/%d,
+MAD_S_P070,Madrid,summer,11520,0.843,6598,6598,6488,%y/%m/%d,
+MAD_S_P073,Madrid,summer,11520,0.323,1578,1578,536,%y/%m/%d,
+MAD_S_P078,Madrid,summer,11520,0.857,8381,8381,8196,%y/%m/%d,
+MAD_S_P088,Madrid,summer,11520,0.838,2997,2997,2926,%y/%m/%d,
+MAD_S_P095,Madrid,summer,11520,0.815,2893,2893,2820,%y/%m/%d,
+MAD_S_P096,Madrid,summer,11520,0.529,2970,2970,1008,%y/%m/%d,
+MAD_S_P107,Madrid,summer,11520,0.424,8072,8072,3557,%y/%m/%d,
+MAD_S_P110,Madrid,summer,11520,0.807,2955,2955,2874,%y/%m/%d,
+MAD_S_P111,Madrid,summer,11520,0.612,4786,4786,3831,%y/%m/%d,
+MAD_W_P001,Madrid,winter,0,,0,0,0,,missing PPM file
+MAD_W_P003,Madrid,winter,11520,0.862,7059,7059,6849,%y/%m/%d,
+MAD_W_P005,Madrid,winter,11520,0.478,263,263,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+MAD_W_P007,Madrid,winter,11520,0.658,3523,3523,1926,%y/%m/%d,
+MAD_W_P008,Madrid,winter,14400,0.886,573,573,569,%y/%m/%d,
+MAD_W_P009,Madrid,winter,11520,0.853,6052,6052,5780,%y/%m/%d,
+MAD_W_P011,Madrid,winter,11520,0.863,2406,2406,2406,%y/%m/%d,
+MAD_W_P012,Madrid,winter,11520,0.0,7411,7411,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+MAD_W_P013,Madrid,winter,11520,0.585,6173,6173,4270,%y/%m/%d,
+MAD_W_P014,Madrid,winter,11520,0.119,1062,1062,165,%y/%m/%d,
+MAD_W_P015,Madrid,winter,11520,0.736,5011,5011,3727,%y/%m/%d,
+MAD_W_P016,Madrid,winter,11520,0.215,649,649,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+MAD_W_P017,Madrid,winter,11520,0.567,4592,4592,3905,%y/%m/%d,
+MAD_W_P018,Madrid,winter,11520,0.588,71,71,67,%y/%m/%d,
+MAD_W_P019,Madrid,winter,11520,0.834,2306,2306,1466,%y/%m/%d,
+MAD_W_P022,Madrid,winter,11520,0.818,3401,3401,3297,%y/%m/%d,
+MAD_W_P023,Madrid,winter,11520,0.845,3881,3881,3151,%y/%m/%d,
+MAD_W_P024,Madrid,winter,11520,0.667,2358,2358,2337,%y/%m/%d,
+MAD_W_P025,Madrid,winter,11520,0.838,3567,3567,3097,%y/%m/%d,
+MAD_W_P026,Madrid,winter,11520,0.719,5419,5419,4629,%y/%m/%d,
+MAD_W_P027,Madrid,winter,11520,0.79,425,425,396,%y/%m/%d,
+MAD_W_P028,Madrid,winter,11520,0.852,5220,5220,4586,%y/%m/%d,
+MAD_W_P029,Madrid,winter,0,,0,0,0,,missing Garmin file
+MAD_W_P030,Madrid,winter,11520,0.727,4892,4892,4803,%y/%m/%d,
+MAD_W_P031,Madrid,winter,11520,0.737,4225,4225,4006,%y/%m/%d,
+MAD_W_P032,Madrid,winter,11520,0.849,4890,4890,4659,%y/%m/%d,
+MAD_W_P033,Madrid,winter,0,,0,0,0,,missing PPM file
+MAD_W_P034,Madrid,winter,0,,0,0,0,,missing PPM file
+MAD_W_P035,Madrid,winter,11520,0.837,6125,6125,5941,%y/%m/%d,
+MAD_W_P036,Madrid,winter,11520,0.832,4580,4580,4190,%y/%m/%d,
+MAD_W_P038,Madrid,winter,11520,0.82,5658,5658,5322,%y/%m/%d,
+MAD_W_P042,Madrid,winter,11520,0.807,241,241,241,%y/%m/%d,
+MAD_W_P044,Madrid,winter,11520,0.847,6938,6938,6525,%y/%m/%d,
+MAD_W_P045,Madrid,winter,11520,0.023,5768,5768,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+MAD_W_P046,Madrid,winter,11520,0.859,6301,5723,5691,%y/%m/%d,
+MAD_W_P047,Madrid,winter,11520,0.56,5913,3555,1985,%y/%m/%d,
+MAD_W_P049,Madrid,winter,11520,0.848,6170,6170,5937,%y/%m/%d,
+MAD_W_P051,Madrid,winter,11520,0.847,3919,3919,3901,%y/%m/%d,
+MAD_W_P052,Madrid,winter,11520,0.829,7757,7757,7526,%y/%m/%d,
+MAD_W_P053,Madrid,winter,11520,0.858,5283,5283,5183,%y/%m/%d,
+MAD_W_P054,Madrid,winter,11520,0.616,974,974,464,%y/%m/%d,
+MAD_W_P055,Madrid,winter,11520,0.742,436,436,436,%y/%m/%d,
+MAD_W_P056,Madrid,winter,11520,0.771,63,63,55,%y/%m/%d,
+MAD_W_P061,Madrid,winter,11520,0.696,3825,3825,3616,%y/%m/%d,
+MAD_W_P063,Madrid,winter,11520,0.859,4271,4271,4167,%y/%m/%d,
+MAD_W_P065,Madrid,winter,0,,0,0,0,,missing Garmin file
+MAD_W_P066,Madrid,winter,11520,0.857,1496,1496,1483,%y/%m/%d,
+MAD_W_P068,Madrid,winter,11520,0.727,1028,1028,857,%y/%m/%d,
+MAD_W_P074,Madrid,winter,11520,0.841,3051,3051,3004,%y/%m/%d,
+MAD_W_P080,Madrid,winter,11520,0.722,6522,6522,3989,%y/%m/%d,
+MAD_W_P090,Madrid,winter,11520,0.837,612,612,544,%y/%m/%d,
+MAD_W_P091,Madrid,winter,11520,0.866,1539,1539,1539,%y/%m/%d,
+MAD_W_P092,Madrid,winter,11520,0.483,1582,1582,1249,%y/%m/%d,
+MAD_W_P095,Madrid,winter,11520,0.847,3862,3862,3613,%y/%m/%d,
+MAD_W_P100,Madrid,winter,11520,0.728,951,951,797,%y/%m/%d,
+MAD_W_P104,Madrid,winter,11520,0.696,3181,3181,2582,%y/%m/%d,
+MAD_W_P108,Madrid,winter,11520,0.735,129,129,129,%y/%m/%d,
+MIL_S_P001,Milan,summer,11520,0.466,5357,5357,2099,excel-date,
+MIL_S_P002,Milan,summer,11520,0.611,6258,6258,3755,excel-date,
+MIL_S_P003,Milan,summer,11520,0.524,5478,5478,3505,excel-date,
+MIL_S_P005,Milan,summer,11520,0.759,5814,5814,4702,excel-date,
+MIL_S_P006,Milan,summer,11520,0.489,7624,7624,4516,excel-date,
+MIL_S_P007,Milan,summer,11520,0.796,3650,3650,2615,excel-date,
+MIL_S_P008,Milan,summer,11520,0.828,3258,3258,2437,excel-date,
+MIL_S_P012,Milan,summer,11520,0.721,5339,5339,3462,excel-date,
+MIL_S_P013,Milan,summer,11520,0.0,6048,6048,0,excel-date,no minutes with both heart rate and PM2.5
+MIL_S_P014,Milan,summer,11520,0.82,8650,8650,7531,excel-date,
+MIL_S_P015,Milan,summer,11520,0.125,12,12,0,excel-date,no minutes with both heart rate and PM2.5
+MIL_S_P016,Milan,summer,11520,0.215,1892,1892,0,excel-date,no minutes with both heart rate and PM2.5
+MIL_S_P017,Milan,summer,0,,0,0,0,,missing PPM file
+MIL_S_P018,Milan,summer,11520,0.53,8757,8488,5096,excel-date,
+MIL_S_P019,Milan,summer,11520,0.423,6673,6428,3054,excel-date,
+MIL_S_P020,Milan,summer,11520,0.828,1958,1958,1602,excel-date,
+MIL_S_P021,Milan,summer,11520,0.834,4797,4797,3655,excel-date,
+MIL_S_P023,Milan,summer,11520,0.87,3746,3746,3727,excel-date,
+MIL_S_P026,Milan,summer,11520,0.861,3466,3466,2531,excel-date,
+MIL_S_P027,Milan,summer,11520,0.773,7693,7693,6985,excel-date,
+MIL_S_P028,Milan,summer,11520,0.834,4356,4322,3763,excel-date,
+MIL_S_P029,Milan,summer,11520,0.673,7419,7419,5748,excel-date,
+MIL_S_P031,Milan,summer,11520,0.41,605,605,244,excel-date,
+MIL_S_P032,Milan,summer,11520,0.504,3949,3949,3044,excel-date,
+MIL_S_P033,Milan,summer,11520,0.8,7136,7136,6229,excel-date,
+MIL_S_P036,Milan,summer,11520,0.189,3132,3132,799,excel-date,
+MIL_S_P037,Milan,summer,11520,0.419,4163,4163,1126,excel-date,
+MIL_S_P047,Milan,summer,11520,0.823,6123,6123,5263,excel-date,
+MIL_S_P048,Milan,summer,0,,0,0,0,,missing PPM file
+MIL_S_P049,Milan,summer,11520,0.853,6074,6074,5506,excel-date,
+MIL_S_P050,Milan,summer,11520,0.84,4597,4597,3786,excel-date,
+MIL_S_P051,Milan,summer,11520,0.763,4382,4382,3157,excel-date,
+MIL_S_P052,Milan,summer,11520,0.71,4875,4875,3974,excel-date,
+MIL_S_P053,Milan,summer,11520,0.716,3523,3523,2588,excel-date,
+MIL_S_P054,Milan,summer,0,,0,0,0,,missing PPM file
+MIL_S_P055,Milan,summer,11520,0.48,5875,5875,3574,excel-date,
+MIL_S_P056,Milan,summer,11520,0.005,6269,6269,0,excel-date,no minutes with both heart rate and PM2.5
+MIL_S_P057,Milan,summer,11520,0.746,8730,8730,6782,excel-date,
+MIL_S_P058,Milan,summer,11520,0.778,5292,5292,4101,excel-date,
+MIL_S_P059,Milan,summer,11520,0.418,2357,2357,1187,excel-date,
+MIL_S_P060,Milan,summer,11520,0.368,4651,4651,1512,excel-date,
+MIL_S_P067,Milan,summer,0,,0,0,0,,missing PPM file
+MIL_S_P068,Milan,summer,0,,0,0,0,,missing Garmin file
+MIL_S_P069,Milan,summer,11520,0.796,2839,2839,2494,excel-date,
+MIL_S_P070,Milan,summer,11520,0.803,5613,5613,3836,excel-date,
+MIL_S_P071,Milan,summer,11520,0.708,4517,4517,2892,excel-date,
+MIL_S_P072,Milan,summer,11520,0.694,4790,4790,2823,excel-date,
+MIL_S_P073,Milan,summer,11520,0.806,6081,6081,5650,excel-date,
+MIL_S_P074,Milan,summer,11520,0.801,9155,9155,8325,excel-date,
+MIL_S_P077,Milan,summer,11520,0.744,1830,1830,1695,excel-date,
+MIL_S_P078,Milan,summer,11520,0.858,4556,4556,4108,excel-date,
+MIL_S_P079,Milan,summer,11520,0.76,7793,7793,6696,excel-date,
+MIL_S_P084,Milan,summer,11520,0.336,5888,5888,2132,excel-date,
+MIL_S_P085,Milan,summer,11520,0.877,2716,2716,2091,excel-date,
+MIL_S_P086,Milan,summer,11520,0.859,8585,8585,8368,excel-date,
+MIL_S_P088,Milan,summer,11520,0.82,7054,7013,6419,excel-date,
+MIL_S_P090,Milan,summer,11520,0.853,4557,4557,4454,excel-date,
+MIL_S_P091,Milan,summer,11520,0.792,4426,4426,2976,excel-date,
+MIL_S_P092,Milan,summer,11520,0.795,4735,4735,3428,excel-date,
+MIL_S_P093,Milan,summer,11520,0.001,3782,3782,15,excel-date,
+MIL_S_P094,Milan,summer,11520,0.475,4996,4996,3168,excel-date,
+MIL_S_P095,Milan,summer,11520,0.82,2856,2856,2157,excel-date,
+MIL_S_P096,Milan,summer,11520,0.207,2121,2121,1301,excel-date,
+MIL_S_P097,Milan,summer,11520,0.739,7431,7431,6442,excel-date,
+MIL_W_P001,Milan,winter,56160,0.0,7915,7915,0,excel-date,no minutes with both heart rate and PM2.5
+MIL_W_P002,Milan,winter,56160,0.166,2933,2933,2540,excel-date,
+MIL_W_P003,Milan,winter,56160,0.0,6745,6253,0,excel-date,no minutes with both heart rate and PM2.5
+MIL_W_P004,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P005,Milan,winter,56160,0.166,2583,2583,2555,excel-date,
+MIL_W_P006,Milan,winter,11520,0.747,5743,5743,5733,excel-date,
+MIL_W_P007,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P008,Milan,winter,11520,0.778,7442,7442,6335,excel-date,
+MIL_W_P009,Milan,winter,11520,0.702,6277,6277,4825,excel-date,
+MIL_W_P010,Milan,winter,11520,0.439,6295,6295,2668,excel-date,
+MIL_W_P011,Milan,winter,11520,0.656,5821,5821,4200,excel-date,
+MIL_W_P012,Milan,winter,0,,0,0,0,,missing Garmin file
+MIL_W_P013,Milan,winter,11520,0.544,6147,6147,3408,excel-date,
+MIL_W_P014,Milan,winter,11520,0.837,6754,6754,6371,excel-date,
+MIL_W_P015,Milan,winter,11520,0.396,6342,6342,2513,excel-date,
+MIL_W_P016,Milan,winter,11520,0.422,2640,2640,1091,excel-date,
+MIL_W_P017,Milan,winter,11520,0.295,3788,3788,1532,excel-date,
+MIL_W_P018,Milan,winter,11520,0.813,6936,6936,5767,excel-date,
+MIL_W_P019,Milan,winter,11520,0.746,7327,7327,5954,excel-date,
+MIL_W_P020,Milan,winter,11520,0.774,7338,7338,6259,excel-date,
+MIL_W_P021,Milan,winter,11520,0.831,5944,5944,4956,excel-date,
+MIL_W_P022,Milan,winter,11520,0.75,2304,2304,2130,excel-date,
+MIL_W_P023,Milan,winter,0,,0,0,0,,missing Garmin file
+MIL_W_P025,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P026,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P027,Milan,winter,11520,0.717,7690,7690,5699,excel-date,
+MIL_W_P028,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P029,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P030,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P031,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P032,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P033,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P034,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P035,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P036,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P038,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P039,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P041,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P042,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P044,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P045,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P047,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P048,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P049,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P050,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P051,Milan,winter,11520,0.65,5450,5450,3886,excel-date,
+MIL_W_P052,Milan,winter,11520,0.596,2123,2123,641,excel-date,
+MIL_W_P053,Milan,winter,11520,0.783,2521,2521,2092,excel-date,
+MIL_W_P054,Milan,winter,0,,0,0,0,,missing Garmin file
+MIL_W_P055,Milan,winter,11520,0.634,2357,2357,1696,excel-date,
+MIL_W_P056,Milan,winter,11520,0.558,3585,3585,2728,excel-date,
+MIL_W_P057,Milan,winter,11520,0.881,5540,5540,4897,excel-date,
+MIL_W_P058,Milan,winter,11520,0.823,5130,5130,4197,excel-date,
+MIL_W_P059,Milan,winter,11520,0.527,3164,3164,1087,excel-date,
+MIL_W_P060,Milan,winter,0,,0,0,0,,missing Garmin file
+MIL_W_P061,Milan,winter,0,,0,0,0,,missing Garmin file
+MIL_W_P062,Milan,winter,11520,0.871,3864,3864,3627,excel-date,
+MIL_W_P063,Milan,winter,11520,0.729,6125,6125,4453,excel-date,
+MIL_W_P064,Milan,winter,11520,0.796,7667,7667,7096,excel-date,
+MIL_W_P065,Milan,winter,0,,0,0,0,,missing Garmin file
+MIL_W_P066,Milan,winter,11520,0.455,4344,4344,1935,excel-date,
+MIL_W_P067,Milan,winter,11520,0.232,7050,7050,1822,excel-date,
+MIL_W_P068,Milan,winter,11520,0.498,7764,7764,4082,excel-date,
+MIL_W_P069,Milan,winter,11520,0.858,6106,6106,5202,excel-date,
+MIL_W_P070,Milan,winter,11520,0.834,5617,5617,5029,excel-date,
+MIL_W_P071,Milan,winter,0,,0,0,0,,missing Garmin file
+MIL_W_P072,Milan,winter,11520,0.742,1902,1902,1279,excel-date,
+MIL_W_P073,Milan,winter,11520,0.808,6930,6930,5553,excel-date,
+MIL_W_P074,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P075,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P076,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P077,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P078,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P079,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P080,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P081,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P082,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P083,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P084,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P085,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P086,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P088,Milan,winter,0,,0,0,0,,missing PPM file
+MIL_W_P089,Milan,winter,0,,0,0,0,,missing PPM file
+THE_S_P001,Thessaloniki,summer,15840,0.658,1888,1888,1679,excel-date (day/year swapped),
+THE_S_P002,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P003,Thessaloniki,summer,14400,0.0,7740,7740,0,excel-date (day/year swapped),no minutes with both heart rate and PM2.5
+THE_S_P004,Thessaloniki,summer,14400,0.437,3681,3681,777,excel-date (day/year swapped),
+THE_S_P005,Thessaloniki,summer,11520,0.84,9292,9292,3327,excel-date (day/year swapped),
+THE_S_P006,Thessaloniki,summer,15840,0.696,8370,8370,7903,excel-date (day/year swapped),
+THE_S_P008,Thessaloniki,summer,11520,0.891,2655,2655,2630,excel-date (day/year swapped),
+THE_S_P009,Thessaloniki,summer,14400,0.601,261,261,261,excel-date (day/year swapped),
+THE_S_P010,Thessaloniki,summer,14400,0.74,7443,7443,7342,excel-date (day/year swapped),
+THE_S_P011,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P012,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P013,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P014,Thessaloniki,summer,11520,0.658,2923,2923,1895,excel-date (day/year swapped),
+THE_S_P018,Thessaloniki,summer,0,,0,0,0,,missing Garmin file
+THE_S_P020,Thessaloniki,summer,0,,0,0,0,,missing Garmin file
+THE_S_P021,Thessaloniki,summer,0,,0,0,0,,missing Garmin file
+THE_S_P022,Thessaloniki,summer,11520,0.86,83,83,83,excel-date (day/year swapped),
+THE_S_P023,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P024,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P025,Thessaloniki,summer,11520,0.814,5427,5427,5083,excel-date (day/year swapped),
+THE_S_P027,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P028,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P029,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P030,Thessaloniki,summer,12960,0.534,5285,5285,2538,excel-date (day/year swapped),
+THE_S_P031,Thessaloniki,summer,14400,0.096,3615,3615,709,excel-date (day/year swapped),
+THE_S_P032,Thessaloniki,summer,14400,0.842,930,930,866,%y/%m/%d,
+THE_S_P033,Thessaloniki,summer,0,,0,0,0,,missing Garmin file
+THE_S_P034,Thessaloniki,summer,14400,0.0,3297,3297,0,excel-date (day/year swapped),no minutes with both heart rate and PM2.5
+THE_S_P035,Thessaloniki,summer,14400,0.798,3276,3276,2369,excel-date (day/year swapped),
+THE_S_P036,Thessaloniki,summer,12960,0.425,3997,3997,975,excel-date (day/year swapped),
+THE_S_P037,Thessaloniki,summer,12960,0.277,1294,1294,452,excel-date (day/year swapped),
+THE_S_P038,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P039,Thessaloniki,summer,15840,0.19,4780,4780,1074,excel-date (day/year swapped),
+THE_S_P041,Thessaloniki,summer,14400,0.562,1912,1912,1405,excel-date (day/year swapped),
+THE_S_P042,Thessaloniki,summer,11520,0.498,1342,1342,692,excel-date (day/year swapped),
+THE_S_P043,Thessaloniki,summer,14400,0.033,4327,4327,101,excel-date (day/year swapped),
+THE_S_P044,Thessaloniki,summer,11520,0.458,1519,1519,514,excel-date (day/year swapped),
+THE_S_P045,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P046,Thessaloniki,summer,11520,0.786,6110,6110,5295,excel-date (day/year swapped),
+THE_S_P047,Thessaloniki,summer,14400,0.57,3269,3269,2126,excel-date (day/year swapped),
+THE_S_P048,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P053,Thessaloniki,summer,14400,0.71,4779,4779,4398,excel-date (day/year swapped),
+THE_S_P054,Thessaloniki,summer,14400,0.613,2402,2402,1636,excel-date (day/year swapped),
+THE_S_P055,Thessaloniki,summer,14400,0.388,4737,4737,2174,excel-date (day/year swapped),
+THE_S_P056,Thessaloniki,summer,14400,0.261,4374,4374,2159,excel-date (day/year swapped),
+THE_S_P059,Thessaloniki,summer,15840,0.181,3730,3730,255,excel-date (day/year swapped),
+THE_S_P060,Thessaloniki,summer,12960,0.719,4714,4714,4279,excel-date (day/year swapped),
+THE_S_P061,Thessaloniki,summer,0,,0,0,0,,missing Garmin file
+THE_S_P062,Thessaloniki,summer,14400,0.55,5654,2280,797,excel-date (day/year swapped),
+THE_S_P063,Thessaloniki,summer,14400,0.595,2736,2736,2046,excel-date (day/year swapped),
+THE_S_P064,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P065,Thessaloniki,summer,11520,0.801,7595,7595,6906,excel-date (day/year swapped),
+THE_S_P066,Thessaloniki,summer,14400,0.547,6162,6162,4289,excel-date (day/year swapped),
+THE_S_P067,Thessaloniki,summer,14400,0.694,9298,9298,9089,excel-date (day/year swapped),
+THE_S_P068,Thessaloniki,summer,10080,0.44,4986,4986,3537,excel-date (day/year swapped),
+THE_S_P069,Thessaloniki,summer,0,,0,0,0,,missing Garmin file
+THE_S_P070,Thessaloniki,summer,10080,0.212,4193,4193,1013,excel-date (day/year swapped),
+THE_S_P071,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P072,Thessaloniki,summer,7200,0.566,5225,5225,3976,excel-date (day/year swapped),
+THE_S_P073,Thessaloniki,summer,11520,0.729,2336,2336,1756,excel-date (day/year swapped),
+THE_S_P074,Thessaloniki,summer,11520,0.789,1287,1287,1206,excel-date (day/year swapped),
+THE_S_P075,Thessaloniki,summer,14400,0.151,2404,2404,215,excel-date (day/year swapped),
+THE_S_P076,Thessaloniki,summer,11520,0.483,4412,4412,3103,excel-date (day/year swapped),
+THE_S_P084,Thessaloniki,summer,14400,0.571,1248,1248,997,excel-date (day/year swapped),
+THE_S_P085,Thessaloniki,summer,14400,0.52,7536,7536,4669,excel-date (day/year swapped),
+THE_S_P086,Thessaloniki,summer,0,,0,0,0,,missing PPM file
+THE_S_P087,Thessaloniki,summer,14400,0.629,7527,7527,7035,excel-date (day/year swapped),
+THE_W_P001,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P003,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P005,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P006,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P007,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P008,Thessaloniki,winter,10051,0.984,8848,8308,8155,%y/%m/%d,
+THE_W_P009,Thessaloniki,winter,11520,0.0,8634,8634,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+THE_W_P010,Thessaloniki,winter,10051,0.941,2738,2738,2648,%y/%m/%d,
+THE_W_P012,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P013,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P014,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P015,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P016,Thessaloniki,winter,10081,0.977,4304,4304,4302,%y/%m/%d,
+THE_W_P017,Thessaloniki,winter,10081,0.46,7314,7314,2480,%y/%m/%d,
+THE_W_P018,Thessaloniki,winter,10051,0.924,7645,7644,7427,%y/%m/%d,
+THE_W_P019,Thessaloniki,winter,10021,0.864,5956,5896,5411,%y/%m/%d,
+THE_W_P020,Thessaloniki,winter,10051,0.906,6275,6275,5983,%y/%m/%d,
+THE_W_P021,Thessaloniki,winter,10051,0.849,4850,4850,3978,%y/%m/%d,
+THE_W_P022,Thessaloniki,winter,9751,0.92,1151,1151,1150,excel-date (day/year swapped),
+THE_W_P024,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P025,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P027,Thessaloniki,winter,8880,0.942,8520,8520,8010,%y/%m/%d,
+THE_W_P028,Thessaloniki,winter,8880,0.956,1013,1013,894,%y/%m/%d,
+THE_W_P029,Thessaloniki,winter,8880,0.866,7103,5816,5193,%y/%m/%d,
+THE_W_P032,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P033,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P036,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P037,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P038,Thessaloniki,winter,9666,0.927,8866,8335,8130,excel-date (day/year swapped),
+THE_W_P039,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P040,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P041,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P042,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P043,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P044,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P045,Thessaloniki,winter,10201,0.0,6684,6684,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+THE_W_P046,Thessaloniki,winter,10201,0.945,6277,6276,5837,%y/%m/%d,
+THE_W_P047,Thessaloniki,winter,10201,0.945,8723,8723,8177,%y/%m/%d,
+THE_W_P048,Thessaloniki,winter,10201,0.0,5499,5073,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+THE_W_P049,Thessaloniki,winter,9691,0.89,6218,6218,6097,excel-date (day/year swapped),
+THE_W_P050,Thessaloniki,winter,9691,0.735,4023,4023,2895,excel-date (day/year swapped),
+THE_W_P051,Thessaloniki,winter,9691,0.0,6364,6364,0,excel-date (day/year swapped),no minutes with both heart rate and PM2.5
+THE_W_P053,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P055,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P057,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P058,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P059,Thessaloniki,winter,9521,0.819,7945,7200,5712,excel-date (day/year swapped),
+THE_W_P060,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P061,Thessaloniki,winter,10141,0.94,3913,3913,3670,excel-date (day/year swapped),
+THE_W_P062,Thessaloniki,winter,10140,0.907,2781,2780,2458,excel-date (day/year swapped),
+THE_W_P063,Thessaloniki,winter,10141,0.92,4053,4053,3955,excel-date (day/year swapped),
+THE_W_P064,Thessaloniki,winter,10141,0.012,4514,4514,72,excel-date (day/year swapped),
+THE_W_P065,Thessaloniki,winter,9901,0.971,7542,7334,7068,excel-date (day/year swapped),
+THE_W_P066,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P067,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P068,Thessaloniki,winter,10051,0.967,8775,8775,8456,%y/%m/%d,
+THE_W_P069,Thessaloniki,winter,10051,0.929,6554,6554,5884,%y/%m/%d,
+THE_W_P070,Thessaloniki,winter,10051,0.857,728,727,701,%y/%m/%d,
+THE_W_P071,Thessaloniki,winter,10051,0.914,8333,8332,7474,%y/%m/%d,
+THE_W_P072,Thessaloniki,winter,10051,0.735,6553,6553,3953,%y/%m/%d,
+THE_W_P073,Thessaloniki,winter,10426,0.969,7710,7710,5447,%y/%m/%d,
+THE_W_P074,Thessaloniki,winter,10426,0.0,7617,7617,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+THE_W_P075,Thessaloniki,winter,10426,0.966,4819,4819,4626,%y/%m/%d,
+THE_W_P077,Thessaloniki,winter,0,,0,0,0,,missing Garmin file
+THE_W_P078,Thessaloniki,winter,10081,0.369,3706,3706,1508,%y/%m/%d,
+THE_W_P079,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P080,Thessaloniki,winter,9901,0.758,6871,6871,5081,%y/%m/%d,
+THE_W_P081,Thessaloniki,winter,0,,0,0,0,,missing PPM file
+THE_W_P082,Thessaloniki,winter,9901,0.625,2943,2943,2740,%y/%m/%d,
+THE_W_P083,Thessaloniki,winter,9901,0.0,5425,5425,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+THE_W_P084,Thessaloniki,winter,9961,0.0,6569,6037,0,excel-date (day/year swapped),no minutes with both heart rate and PM2.5
+THE_W_P085,Thessaloniki,winter,9961,0.0,1952,1830,0,%y/%m/%d,no minutes with both heart rate and PM2.5
+THE_W_P086,Thessaloniki,winter,9961,0.0,2949,2465,0,excel-date (day/year swapped),no minutes with both heart rate and PM2.5
+THE_W_P087,Thessaloniki,winter,0,,0,0,0,,missing PPM file

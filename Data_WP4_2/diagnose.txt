@@ -1,0 +1,200 @@
+====================================================================================================
+CITY: Athens
+  [GARMIN] ATHENS\GARMIN\SUMMER\ATH_S_P002.xlsx
+    shape: (11522, 23)
+    columns: ['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11', 'Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14', 'Unnamed: 15', 'Unnamed: 16', 'Unnamed: 17', 'Unnamed: 18', 'Unnamed: 19', 'Unnamed: 20', 'Unnamed: 21', 'Unnamed: 22']
+       Unnamed: 0 Unnamed: 1      Unnamed: 2   Unnamed: 3            Unnamed: 4     Unnamed: 5              Unnamed: 6 Unnamed: 7          Unnamed: 8             Unnamed: 9              Unnamed: 10 Unnamed: 11   Unnamed: 12 Unnamed: 13 Unnamed: 14            Unnamed: 15           Unnamed: 16 Unnamed: 17       Unnamed: 18        Unnamed: 19        Unnamed: 20        Unnamed: 21      Unnamed: 22
+    0         NaN        NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN         NaN           NaN         NaN         NaN                    NaN                   NaN         NaN               NaN                NaN                NaN                NaN              NaN
+    1        Date       Time  Avg heart rate  Sleep level  Adjusted sleep level  Activity Type  Adjusted activity type  Intensity  Adjusted Intensity  Move IQ Activity Type  Activity Type - Move IQ       Steps  Distance (m)        kcal      M.E.T.  Mean Motion Intensity  Max Motion Intensity      Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s  Epoch summaryId
+    2  2019-04-02      00:00             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN         NaN           NaN         NaN         NaN                    NaN                   NaN         NaN               NaN                NaN                NaN                NaN              NaN
+    (header looks missing; first raw rows:)
+               0      1               2            3                     4              5                       6          7                   8                      9                        10     11            12    13      14                     15                    16      17                18                 19                 20                 21               22
+    0         NaN    NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN              NaN
+    1         NaN    NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN              NaN
+    2        Date   Time  Avg heart rate  Sleep level  Adjusted sleep level  Activity Type  Adjusted activity type  Intensity  Adjusted Intensity  Move IQ Activity Type  Activity Type - Move IQ  Steps  Distance (m)  kcal  M.E.T.  Mean Motion Intensity  Max Motion Intensity  Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s  Epoch summaryId
+    3  2019-04-02  00:00             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN              NaN
+    4  2019-04-02  00:01             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN              NaN
+    5  2019-04-02  00:02             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN              NaN
+  [PPM] ATHENS\PPM SENSORS\SUMMER\ATH_S_P002.xlsx
+    shape: (7584, 15)
+    columns: ['IMEI', 'Pm1_std', 'Pm2.5_std', 'Pm10_std', 'Pm1_env', 'Pm25_env', 'Pm10_env', 'Temp', 'Humi', 'Bat', 'Alt', 'Speed', 'Counter', 'Date', 'Time']
+                  IMEI  Pm1_std  Pm2.5_std  Pm10_std  Pm1_env  Pm25_env  Pm10_env  Temp  Humi  Bat  Alt  Speed  Counter       Date                Time
+    0  865067027606899        8         10        10        8        10        10   297   151   29  0.0    0.0       10 2001-04-19 1900-01-01 16:28:08
+    1  865067027606899        7          9         9        7         9         9   297   151   35  0.0    0.0       60 2001-04-19 1900-01-01 16:29:02
+    2  865067027606899        7          9         9        7         9         9   297   151   35  0.0    0.0      120 2001-04-19 1900-01-01 16:30:07
+  Unpaired examples:
+    only GARMIN (no PPM): key=summer/ATH_S_P037  file=ATHENS\GARMIN\SUMMER\ATH_S_P037.xlsx
+    only PPM (no GARMIN): key=winter/ATH_W_P021  file=ATHENS\PPM SENSORS\WINTER\ATH_W_P021.xlsx
+    only PPM (no GARMIN): key=winter/ATH_W_P022  file=ATHENS\PPM SENSORS\WINTER\ATH_W_P022.xlsx
+    only PPM (no GARMIN): key=winter/ATH_W_P023  file=ATHENS\PPM SENSORS\WINTER\ATH_W_P023.xlsx
+    only GARMIN (no PPM): key=winter/ATH_W_P041  file=ATHENS\GARMIN\WINTER\ATH_W_P041.xlsx
+    only PPM (no GARMIN): key=winter/ATH_W_P044  file=ATHENS\PPM SENSORS\WINTER\ATH_W_P044.xlsx
+    only GARMIN (no PPM): key=winter/ATH_W_P092  file=ATHENS\GARMIN\WINTER\ATH_W_P092.xlsx
+====================================================================================================
+CITY: Basel
+  [GARMIN] BASEL\GARMIN\SUMMER\BSL_S_P039.xlsx
+    shape: (87842, 23)
+    columns: ['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11', 'Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14', 'Unnamed: 15', 'Unnamed: 16', 'Unnamed: 17', 'Unnamed: 18', 'Unnamed: 19', 'Unnamed: 20', 'Unnamed: 21', 'Unnamed: 22']
+       Unnamed: 0 Unnamed: 1      Unnamed: 2   Unnamed: 3            Unnamed: 4     Unnamed: 5              Unnamed: 6 Unnamed: 7          Unnamed: 8             Unnamed: 9              Unnamed: 10 Unnamed: 11   Unnamed: 12 Unnamed: 13 Unnamed: 14            Unnamed: 15           Unnamed: 16 Unnamed: 17       Unnamed: 18        Unnamed: 19        Unnamed: 20        Unnamed: 21      Unnamed: 22
+    0         NaN        NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN         NaN           NaN         NaN         NaN                    NaN                   NaN         NaN               NaN                NaN                NaN                NaN              NaN
+    1        Date       Time  Avg heart rate  Sleep level  Adjusted sleep level  Activity Type  Adjusted activity type  Intensity  Adjusted Intensity  Move IQ Activity Type  Activity Type - Move IQ       Steps  Distance (m)        kcal      M.E.T.  Mean Motion Intensity  Max Motion Intensity      Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s  Epoch summaryId
+    2  2018-09-01      00:00             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN         NaN           NaN         NaN         NaN                    NaN                   NaN         NaN               NaN                NaN                NaN                NaN              NaN
+    (header looks missing; first raw rows:)
+               0      1               2            3                     4              5                       6          7                   8                      9                        10     11            12    13      14                     15                    16      17                18                 19                 20                 21               22
+    0         NaN    NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN              NaN
+    1         NaN    NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN              NaN
+    2        Date   Time  Avg heart rate  Sleep level  Adjusted sleep level  Activity Type  Adjusted activity type  Intensity  Adjusted Intensity  Move IQ Activity Type  Activity Type - Move IQ  Steps  Distance (m)  kcal  M.E.T.  Mean Motion Intensity  Max Motion Intensity  Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s  Epoch summaryId
+    3  2018-09-01  00:00             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN              NaN
+    4  2018-09-01  00:01             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN              NaN
+    5  2018-09-01  00:02             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN              NaN
+  [PPM] BASEL\PPM SENSORS\SUMMER\BSL_S_P001.xlsx
+    shape: (593, 15)
+    columns: ['IMEI', 'Pm1_std', 'Pm2.5_std', 'Pm10_std', 'Pm1_env', 'Pm25_env', 'Pm10_env', 'Temp', 'Humi', 'Bat', 'Alt', 'Speed', 'Counter', 'Date', 'Time']
+                  IMEI  Pm1_std  Pm2.5_std  Pm10_std  Pm1_env  Pm25_env  Pm10_env  Temp  Humi  Bat  Alt  Speed  Counter      Date      Time
+    0  865067027604688        2          3         3        2         3         3   242   434   97  0.0    0.0       60  18/09/13  11:35:50
+    1  865067027604688        0          1         1        0         1         1   243   434   97  0.0    0.0       60  18/09/13  11:37:34
+    2  865067027604688        4          4         4        4         4         4   243   433   96  0.0    0.0       60  18/09/13  11:39:15
+  Unpaired examples:
+    only PPM (no GARMIN): key=summer/BSL_S_P001  file=BASEL\PPM SENSORS\SUMMER\BSL_S_P001.xlsx
+    only PPM (no GARMIN): key=summer/BSL_S_P002  file=BASEL\PPM SENSORS\SUMMER\BSL_S_P002.xlsx
+    only PPM (no GARMIN): key=summer/BSL_S_P003  file=BASEL\PPM SENSORS\SUMMER\BSL_S_P003.xlsx
+    only PPM (no GARMIN): key=summer/BSL_S_P004  file=BASEL\PPM SENSORS\SUMMER\BSL_S_P004.xlsx
+    only GARMIN (no PPM): key=summer/BSL_S_P047  file=BASEL\GARMIN\SUMMER\BSL_S_P047.xlsx
+====================================================================================================
+CITY: Brno
+  [GARMIN] BRNO\GARMIN\SUMMER\BRN_S_P001.xlsx
+    shape: (11522, 23)
+    columns: ['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11', 'Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14', 'Unnamed: 15', 'Unnamed: 16', 'Unnamed: 17', 'Unnamed: 18', 'Unnamed: 19', 'Unnamed: 20', 'Unnamed: 21', 'Unnamed: 22']
+       Unnamed: 0 Unnamed: 1      Unnamed: 2   Unnamed: 3            Unnamed: 4     Unnamed: 5              Unnamed: 6 Unnamed: 7          Unnamed: 8             Unnamed: 9              Unnamed: 10 Unnamed: 11   Unnamed: 12 Unnamed: 13 Unnamed: 14            Unnamed: 15           Unnamed: 16 Unnamed: 17       Unnamed: 18        Unnamed: 19        Unnamed: 20        Unnamed: 21          Unnamed: 22
+    0         NaN        NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN         NaN           NaN         NaN         NaN                    NaN                   NaN         NaN               NaN                NaN                NaN                NaN                  NaN
+    1        Date       Time  Avg heart rate  Sleep level  Adjusted sleep level  Activity Type  Adjusted activity type  Intensity  Adjusted Intensity  Move IQ Activity Type  Activity Type - Move IQ       Steps  Distance (m)        kcal      M.E.T.  Mean Motion Intensity  Max Motion Intensity      Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s      Epoch summaryId
+    2  2019-05-29      00:00             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY           0             0           0    0.066667                      0                     0         NaN               NaN                NaN                NaN                NaN  x300fcfb-5cedaf60-8
+    (header looks missing; first raw rows:)
+               0      1               2            3                     4              5                       6          7                   8                      9                        10     11            12    13        14                     15                    16      17                18                 19                 20                 21                   22
+    0         NaN    NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN       NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN                  NaN
+    1         NaN    NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN       NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN                  NaN
+    2        Date   Time  Avg heart rate  Sleep level  Adjusted sleep level  Activity Type  Adjusted activity type  Intensity  Adjusted Intensity  Move IQ Activity Type  Activity Type - Move IQ  Steps  Distance (m)  kcal    M.E.T.  Mean Motion Intensity  Max Motion Intensity  Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s      Epoch summaryId
+    3  2019-05-29  00:00             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY      0             0     0  0.066667                      0                     0     NaN               NaN                NaN                NaN                NaN  x300fcfb-5cedaf60-8
+    4  2019-05-29  00:01             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY      0             0     0  0.066667                      0                     0     NaN               NaN                NaN                NaN                NaN  x300fcfb-5cedaf60-8
+    5  2019-05-29  00:02             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY      0             0     0  0.066667                      0                     0     NaN               NaN                NaN                NaN                NaN  x300fcfb-5cedaf60-8
+  [PPM] BRNO\PPM SENSORS\SUMMER\BRN_S_P001.xlsx
+    shape: (8128, 16)
+    columns: ['imei', 'pm10env', 'pm25env', 'pm100env', 'pm10std', 'pm25std', 'pm100std', 'temp', 'humidity', 'vbatt', 'FMHDS', 'speed_kph', 'altitude', 'counter', 'date', 'hour']
+                  imei  pm10env  pm25env  pm100env  pm10std  pm25std  pm100std  temp  humidity  vbatt  FMHDS  speed_kph  altitude  counter       date                hour
+    0  865067027606014        0        0         0        0        0         0   242       367     34      0        0.0       0.0       10 2019-05-30 1900-01-01 14:23:42
+    1  865067027606014        1        1         1        1        1         1   243       366     39      0        0.0       0.0       60 2019-05-30 1900-01-01 14:24:34
+    2  865067027606014        1        1         1        1        1         1   243       366     41      0        0.0       0.0      120 2019-05-30 1900-01-01 14:25:35
+  Unpaired examples:
+    only GARMIN (no PPM): key=summer/BRN_S_P014  file=BRNO\GARMIN\SUMMER\BRN_S_P014.xlsx
+    only GARMIN (no PPM): key=winter/BRN_W_P002  file=BRNO\GARMIN\WINTER\BRN_W_P002.xlsx
+    only GARMIN (no PPM): key=winter/BRN_W_P003  file=BRNO\GARMIN\WINTER\BRN_W_P003.xlsx
+    only GARMIN (no PPM): key=winter/BRN_W_P004  file=BRNO\GARMIN\WINTER\BRN_W_P004.xlsx
+    only PPM (no GARMIN): key=winter/BRN_W_P064  file=BRNO\PPM SENSORS\WINTER\BRN_W_P064.xlsx
+    only PPM (no GARMIN): key=winter/BRN_W_P072  file=BRNO\PPM SENSORS\WINTER\BRN_W_P072.xlsx
+====================================================================================================
+CITY: Ljubljana
+  [GARMIN] LJUBLJANA\GARMIN\SUMMER\LJU_S_P001.xlsx
+    shape: (11522, 23)
+    columns: ['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11', 'Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14', 'Unnamed: 15', 'Unnamed: 16', 'Unnamed: 17', 'Unnamed: 18', 'Unnamed: 19', 'Unnamed: 20', 'Unnamed: 21', 'Unnamed: 22']
+       Unnamed: 0 Unnamed: 1      Unnamed: 2   Unnamed: 3            Unnamed: 4     Unnamed: 5              Unnamed: 6 Unnamed: 7          Unnamed: 8             Unnamed: 9              Unnamed: 10 Unnamed: 11   Unnamed: 12 Unnamed: 13 Unnamed: 14            Unnamed: 15           Unnamed: 16 Unnamed: 17       Unnamed: 18        Unnamed: 19        Unnamed: 20        Unnamed: 21          Unnamed: 22
+    0         NaN        NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN         NaN           NaN         NaN         NaN                    NaN                   NaN         NaN               NaN                NaN                NaN                NaN                  NaN
+    1        Date       Time  Avg heart rate  Sleep level  Adjusted sleep level  Activity Type  Adjusted activity type  Intensity  Adjusted Intensity  Move IQ Activity Type  Activity Type - Move IQ       Steps  Distance (m)        kcal      M.E.T.  Mean Motion Intensity  Max Motion Intensity      Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s      Epoch summaryId
+    2  2019-05-21      00:00             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY           0             0           0    0.066667                      0                     0         NaN               NaN                NaN                NaN                NaN  x2fc163c-5ce32360-8
+    (header looks missing; first raw rows:)
+               0      1               2            3                     4              5                       6          7                   8                      9                        10     11            12    13        14                     15                    16      17                18                 19                 20                 21                   22
+    0         NaN    NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN       NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN                  NaN
+    1         NaN    NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN       NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN                  NaN
+    2        Date   Time  Avg heart rate  Sleep level  Adjusted sleep level  Activity Type  Adjusted activity type  Intensity  Adjusted Intensity  Move IQ Activity Type  Activity Type - Move IQ  Steps  Distance (m)  kcal    M.E.T.  Mean Motion Intensity  Max Motion Intensity  Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s      Epoch summaryId
+    3  2019-05-21  00:00             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY      0             0     0  0.066667                      0                     0     NaN               NaN                NaN                NaN                NaN  x2fc163c-5ce32360-8
+    4  2019-05-21  00:01             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY      0             0     0  0.066667                      0                     0     NaN               NaN                NaN                NaN                NaN  x2fc163c-5ce32360-8
+    5  2019-05-21  00:02             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY      0             0     0  0.066667                      0                     0     NaN               NaN                NaN                NaN                NaN  x2fc163c-5ce32360-8
+  [PPM] LJUBLJANA\PPM SENSORS\SUMMER\LJU_S_P001.xls
+    could not read: ImportError: `Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.
+  Unpaired examples:
+    only GARMIN (no PPM): key=summer/LJU_S_P024  file=LJUBLJANA\GARMIN\SUMMER\LJU_S_P024.xlsx
+    only GARMIN (no PPM): key=summer/LJU_S_P035  file=LJUBLJANA\GARMIN\SUMMER\LJU_S_P035.xlsx
+    only GARMIN (no PPM): key=summer/LJU_S_P036  file=LJUBLJANA\GARMIN\SUMMER\LJU_S_P036.xlsx
+    only GARMIN (no PPM): key=summer/LJU_S_P047  file=LJUBLJANA\GARMIN\SUMMER\LJU_S_P047.xlsx
+    only PPM (no GARMIN): key=winter/LJU_W_P057  file=LJUBLJANA\PPM SENSORS\WINTER\LJU_W_P057.xls
+    only PPM (no GARMIN): key=winter/LJU_W_P073  file=LJUBLJANA\PPM SENSORS\WINTER\LJU_W_P073.xls
+    only PPM (no GARMIN): key=winter/LJU_W_P082  file=LJUBLJANA\PPM SENSORS\WINTER\LJU_W_P082.xls
+====================================================================================================
+CITY: Madrid
+  [GARMIN] MADRID\GARMIN\SUMMER\MAD_S_P003.xlsx
+    shape: (11520, 23)
+    columns: ['Date', 'Time', 'Avg heart rate', 'Sleep level', 'Adjusted sleep level', 'Activity Type', 'Adjusted activity type', 'Intensity', 'Adjusted Intensity', 'Move IQ Activity Type', 'Activity Type - Move IQ', 'Steps', 'Distance (m)', 'kcal', 'M.E.T.', 'Mean Motion Intensity', 'Max Motion Intensity', 'Stress', 'Heart rate 0-15s', 'Heart rate 15-30s', 'Heart rate 30-45s', 'Heart rate 45-60s', 'Epoch summaryId']
+             Date   Time  Avg heart rate Sleep level Adjusted sleep level Activity Type Adjusted activity type  Intensity Adjusted Intensity Move IQ Activity Type Activity Type - Move IQ  Steps  Distance (m)  kcal    M.E.T.  Mean Motion Intensity  Max Motion Intensity  Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s      Epoch summaryId
+    0  2019-04-04  00:00             NaN         NaN                  NaN     SEDENTARY              SEDENTARY  SEDENTARY          SEDENTARY                   NaN               SEDENTARY    0.0           0.0   0.0  0.066667                    0.0                   0.0     NaN               NaN                NaN                NaN                NaN  x2fc0792-5ca52ce0-8
+    1  2019-04-04  00:01             NaN         NaN                  NaN     SEDENTARY              SEDENTARY  SEDENTARY          SEDENTARY                   NaN               SEDENTARY    0.0           0.0   0.0  0.066667                    0.0                   0.0     NaN               NaN                NaN                NaN                NaN  x2fc0792-5ca52ce0-8
+    2  2019-04-04  00:02             NaN         NaN                  NaN     SEDENTARY              SEDENTARY  SEDENTARY          SEDENTARY                   NaN               SEDENTARY    0.0           0.0   0.0  0.066667                    0.0                   0.0     NaN               NaN                NaN                NaN                NaN  x2fc0792-5ca52ce0-8
+  [PPM] MADRID\PPM SENSORS\SUMMER\MAD_S_P003.xlsx
+    shape: (4683, 16)
+    columns: ['imei', 'pm10env', 'pm25env', 'pm100env', 'pm10std', 'pm25std', 'pm100std', 'temp', 'humidity', 'vbatt', 'FMHDS', 'speed_kph', 'altitude', 'counter', 'date', 'hour']
+                  imei  pm10env  pm25env  pm100env  pm10std  pm25std  pm100std  temp  humidity  vbatt  FMHDS  speed_kph  altitude  counter      date      hour
+    0  865067026420201        2        3         4        2        3         4   229       152     35      0        0.0       0.0       10  19/04/04  10:16:10
+    1  865067026420201        2        3         4        2        3         4   229       151     38      0        0.0       0.0       60  19/04/04  10:17:01
+    2  865067026420201        1        1         1        1        1         1   245       136     41      0        0.0       0.0       10  19/04/04  10:18:04
+  Unpaired examples:
+    only GARMIN (no PPM): key=winter/MAD_W_P001  file=MADRID\GARMIN\WINTER\MAD_W_P001.xlsx
+    only PPM (no GARMIN): key=winter/MAD_W_P029  file=MADRID\PPM SENSORS\WINTER\MAD_W_P029.xlsx
+    only GARMIN (no PPM): key=winter/MAD_W_P033  file=MADRID\GARMIN\WINTER\MAD_W_P033.xlsx
+    only GARMIN (no PPM): key=winter/MAD_W_P034  file=MADRID\GARMIN\WINTER\MAD_W_P034.xlsx
+    only PPM (no GARMIN): key=winter/MAD_W_P065  file=MADRID\PPM SENSORS\WINTER\MAD_W_P065.xlsx
+====================================================================================================
+CITY: Milan
+  [GARMIN] MILAN\GARMIN\SUMMER\MIL_S_P001.xlsx
+    shape: (11522, 23)
+    columns: ['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11', 'Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14', 'Unnamed: 15', 'Unnamed: 16', 'Unnamed: 17', 'Unnamed: 18', 'Unnamed: 19', 'Unnamed: 20', 'Unnamed: 21', 'Unnamed: 22']
+       Unnamed: 0 Unnamed: 1      Unnamed: 2   Unnamed: 3            Unnamed: 4     Unnamed: 5              Unnamed: 6 Unnamed: 7          Unnamed: 8             Unnamed: 9              Unnamed: 10 Unnamed: 11   Unnamed: 12 Unnamed: 13 Unnamed: 14            Unnamed: 15           Unnamed: 16 Unnamed: 17       Unnamed: 18        Unnamed: 19        Unnamed: 20        Unnamed: 21          Unnamed: 22
+    0         NaN        NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN         NaN           NaN         NaN         NaN                    NaN                   NaN         NaN               NaN                NaN                NaN                NaN                  NaN
+    1        Date       Time  Avg heart rate  Sleep level  Adjusted sleep level  Activity Type  Adjusted activity type  Intensity  Adjusted Intensity  Move IQ Activity Type  Activity Type - Move IQ       Steps  Distance (m)        kcal      M.E.T.  Mean Motion Intensity  Max Motion Intensity      Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s      Epoch summaryId
+    2  2019-06-24      00:00             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY           0             0           0    0.066667                      0                     0         NaN               NaN                NaN                NaN                NaN  x2fe6592-5d0ff660-8
+    (header looks missing; first raw rows:)
+               0      1               2            3                     4              5                       6          7                   8                      9                        10     11            12    13        14                     15                    16      17                18                 19                 20                 21                   22
+    0         NaN    NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN       NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN                  NaN
+    1         NaN    NaN             NaN          NaN                   NaN            NaN                     NaN        NaN                 NaN                    NaN                      NaN    NaN           NaN   NaN       NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN                  NaN
+    2        Date   Time  Avg heart rate  Sleep level  Adjusted sleep level  Activity Type  Adjusted activity type  Intensity  Adjusted Intensity  Move IQ Activity Type  Activity Type - Move IQ  Steps  Distance (m)  kcal    M.E.T.  Mean Motion Intensity  Max Motion Intensity  Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s      Epoch summaryId
+    3  2019-06-24  00:00             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY      0             0     0  0.066667                      0                     0     NaN               NaN                NaN                NaN                NaN  x2fe6592-5d0ff660-8
+    4  2019-06-24  00:01             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY      0             0     0  0.066667                      0                     0     NaN               NaN                NaN                NaN                NaN  x2fe6592-5d0ff660-8
+    5  2019-06-24  00:02             NaN          NaN                   NaN      SEDENTARY               SEDENTARY  SEDENTARY           SEDENTARY                    NaN                SEDENTARY      0             0     0  0.066667                      0                     0     NaN               NaN                NaN                NaN                NaN  x2fe6592-5d0ff660-8
+  [PPM] MILAN\PPM SENSORS\SUMMER\MIL_S_P001.xlsx
+    shape: (5378, 16)
+    columns: ['imei', 'pm10env', 'pm25env', 'pm100env', 'pm10std', 'pm25std', 'pm100std', 'temp', 'humidity', 'vbatt', 'FMHDS', 'speed_kph', 'altitude', 'counter', 'date', 'hour']
+                  imei  pm10env  pm25env  pm100env  pm10std  pm25std  pm100std  temp  humidity  vbatt  FMHDS  speed_kph  altitude  counter       date      hour
+    0  865067027616054       19       23        23       19       23        23   276       423     35      0        0.0       0.0       10 2019-06-24  00:06:44
+    1  865067027616054       19       23        23       19       23        23   276       422     39      0        0.0       0.0       60 2019-06-24  00:07:38
+    2  865067027616054       19       23        23       19       23        23   276       422     41      0        0.0       0.0      120 2019-06-24  00:08:40
+  Unpaired examples:
+    only GARMIN (no PPM): key=summer/MIL_S_P017  file=MILAN\GARMIN\SUMMER\MIL_S_P017.xlsx
+    only GARMIN (no PPM): key=summer/MIL_S_P048  file=MILAN\GARMIN\SUMMER\MIL_S_P048.xlsx
+    only GARMIN (no PPM): key=summer/MIL_S_P054  file=MILAN\GARMIN\SUMMER\MIL_S_P054.xlsx
+    only GARMIN (no PPM): key=summer/MIL_S_P067  file=MILAN\GARMIN\SUMMER\MIL_S_P067.xlsx
+    only PPM (no GARMIN): key=summer/MIL_S_P068  file=MILAN\PPM SENSORS\SUMMER\MIL_S_P068.xlsx
+    only PPM (no GARMIN): key=winter/MIL_W_P012  file=MILAN\PPM SENSORS\WINTER\MIL_W_P012.xlsx
+    only PPM (no GARMIN): key=winter/MIL_W_P023  file=MILAN\PPM SENSORS\WINTER\MIL_W_P023.xlsx
+    only PPM (no GARMIN): key=winter/MIL_W_P054  file=MILAN\PPM SENSORS\WINTER\MIL_W_P054.xlsx
+====================================================================================================
+CITY: Thessaloniki
+  [GARMIN] THESSALONIKI\GARMIN\SUMMER\THE_S_P001.xlsx
+    shape: (15840, 23)
+    columns: ['Date', 'Time', 'Avg heart rate', 'Sleep level', 'Adjusted sleep level', 'Activity Type', 'Adjusted activity type', 'Intensity', 'Adjusted Intensity', 'Move IQ Activity Type', 'Activity Type - Move IQ', 'Steps', 'Distance (m)', 'kcal', 'M.E.T.', 'Mean Motion Intensity', 'Max Motion Intensity', 'Stress', 'Heart rate 0-15s', 'Heart rate 15-30s', 'Heart rate 30-45s', 'Heart rate 45-60s', 'Epoch summaryId']
+             Date   Time  Avg heart rate Sleep level Adjusted sleep level Activity Type Adjusted activity type Intensity Adjusted Intensity Move IQ Activity Type Activity Type - Move IQ  Steps  Distance (m)  kcal  M.E.T.  Mean Motion Intensity  Max Motion Intensity  Stress  Heart rate 0-15s  Heart rate 15-30s  Heart rate 30-45s  Heart rate 45-60s Epoch summaryId
+    0  2019-06-25  00:00             NaN         NaN                  NaN           NaN                    NaN       NaN                NaN                   NaN                     NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN             NaN
+    1  2019-06-25  00:01             NaN         NaN                  NaN           NaN                    NaN       NaN                NaN                   NaN                     NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN             NaN
+    2  2019-06-25  00:02             NaN         NaN                  NaN           NaN                    NaN       NaN                NaN                   NaN                     NaN    NaN           NaN   NaN     NaN                    NaN                   NaN     NaN               NaN                NaN                NaN                NaN             NaN
+  [PPM] THESSALONIKI\PPM SENSORS\SUMMER\THE_S_P001.xlsx
+    shape: (1951, 15)
+    columns: ['IMEI', 'Pm1_std', 'Pm2.5_std', 'Pm10_std', 'Pm1_env', 'Pm25_env', 'Pm10_env', 'Temp', 'Humi', 'Bat', 'Alt', 'Speed', 'Counter', 'Date', 'Time']
+           IMEI  Pm1_std  Pm2.5_std  Pm10_std  Pm1_env  Pm25_env  Pm10_env  Temp  Humi  Bat  Alt  Speed  Counter       Date                Time
+    0  0.865067       17         23        25       17        23        25   293   455   97    0      0       10 2026-06-19 1900-01-01 21:37:04
+    1  0.865067       18         23        25       18        23        25   292   455   97    0      0       60 2026-06-19 1900-01-01 21:37:55
+    2  0.865067       18         23        25       18        23        25   292   455   98    0      0      120 2026-06-19 1900-01-01 21:38:54
+  Unpaired examples:
+    only GARMIN (no PPM): key=summer/THE_S_P002  file=THESSALONIKI\GARMIN\SUMMER\THE_S_P002.xlsx
+    only GARMIN (no PPM): key=summer/THE_S_P011  file=THESSALONIKI\GARMIN\SUMMER\THE_S_P011.xlsx
+    only GARMIN (no PPM): key=summer/THE_S_P012  file=THESSALONIKI\GARMIN\SUMMER\THE_S_P012.xlsx
+    only GARMIN (no PPM): key=summer/THE_S_P013  file=THESSALONIKI\GARMIN\SUMMER\THE_S_P013.xlsx
+    only PPM (no GARMIN): key=summer/THE_S_P018  file=THESSALONIKI\PPM SENSORS\SUMMER\THE_S_P018.xlsx
+    only PPM (no GARMIN): key=summer/THE_S_P020  file=THESSALONIKI\PPM SENSORS\SUMMER\THE_S_P020.xlsx
+    only PPM (no GARMIN): key=summer/THE_S_P021  file=THESSALONIKI\PPM SENSORS\SUMMER\THE_S_P021.xlsx
+    only PPM (no GARMIN): key=summer/THE_S_P033  file=THESSALONIKI\PPM SENSORS\SUMMER\THE_S_P033.xlsx
